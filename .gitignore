@@ -1,0 +1,12 @@
+# Track only the shared files. Every book has its own repository.
+/*
+!/.gitignore
+!/README.md
+!/INDEX.md
+!/AGENTS.md
+!/sync.sh
+!/.github/
+!/.claude/
+
+.claude/settings.local.json
+.DS_Store

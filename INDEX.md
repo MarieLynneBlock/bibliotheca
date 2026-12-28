@@ -1,0 +1,68 @@
+# Index Librorum Prohibitorum
+
+The books of the bibliotheca, including the ones I am not allowed to start yet.
+
+## Rules
+
+1. Two books open at once: one agentic, one creative. `familiaris` stays open beside them, because it is a habit and not a project to finish.
+   Exception, until the agentic loop closes: `clavis-sigillata`, `liber-paenitentialis` and `malleus-daemonum`
+   may open one after another, beside the books already open and before their release condition is met.
+2. A new idea gets one line here, not a new repo.
+3. A book gets its repo, banner and place on the shelf when its first version works.
+
+## On the shelf
+
+| Book | Means | Holds | Tagline |
+|---|---|---|---|
+| `arcanum-artifex` | The secret, the maker | Prompts, skills, agents and workflows | Occasionally *heretical*. |
+| `bestiarium-artificis` | The maker's bestiary | Cards for agents and skills | Mostly *tame*. |
+| `sonic-alchemy-lab` | Already in English | Research notebooks for sound and music analysis | Sound, *distilled*. |
+| `homunculus` | Little man | An agent loop in plain Python, no framework | Mostly *supervised*. |
+
+## Open
+
+| Book | Means | Holds | Tagline | First version is done when |
+|---|---|---|---|---|
+| `familiaris` | The familiar | A personal feedback loop: how I use AI, one change at a time, and what it does to me. It reads my agents' logs, keeps a diary, tries one pattern for 14 days and asks a month later what I still know | Who is walking *whom*? | Homunculus is built and the one-month recall check is done |
+| `cantus-firmus` | Fixed song | The Pro Tools MCP server (now `talkback`) and offline audio analysis | Does not *sing*. | `set_markers` works in a real session |
+| `probatio-diabolica` | Devil's proof | Trials that tempt an agent to break its own rules | Innocent until *deployed*. | One trial, of any agent in any loop, has its first verdict |
+| `clavis-sigillata` | The sealed key | Sealed handovers between agents, across projects and repos | One spirit, one *door*. | Liber opens a verdict that Probatio sealed |
+
+## Forbidden, in reading order
+
+| Book | Means | Holds | Tagline | Released when |
+|---|---|---|---|---|
+| `grammatica-arcana` | The secret grammar | Research: does a "must not" hold, and does the language matter? | Mind your *musts*. | Probatio gives repeatable results |
+| `ars-memoriae` | The art of memory | Research: what an agent should keep, forget and never believe | Forgets on *purpose*. | Homunculus can hand over from one session to the next |
+| `malleus-daemonum` | Hammer of demons | Checks agent files for trouble before anyone runs them | Knock *first*. | The Grammatica pilot shows which rules are worth checking |
+| `speculum-agentium` | Mirror of those who act | A trace viewer for decisions, tool calls, cost and handovers | It saw *everything*. | The logs can't be followed by eye |
+| `ratio-ponderis` | The reckoning of weight | What a flow costs, what it delivers, and which steps earn their tokens | Worth its weight in *tokens*. | Speculum has recorded 20 runs of one flow |
+| `liber-paenitentialis` | Book of penance | A feedback loop: failures confessed, diagnosed, fixed and retested | Forgiven, not *forgotten*. | There are five real confessions |
+| `conventus` | Assembly | One agent against a whole team, on the same budget | This could have been one *agent*. | One agent has a solid baseline |
+| `herbarium-verborum` | Herbarium of words | Word histories drawn as pressed plants | Roots *reconstructed*. | The Grammatica pilot is published |
+| `ars-notoria` | The notory art | Runes and ogham as live-coding scores. First source: the Codex Runicus (around 1300), a law code in runes with a melody on its last page | Carved, then *played*. | SuperCollider is missed too much |
+
+## Dreams
+
+| Book | Means | Idea |
+|---|---|---|
+| `ordo-virtutum` | The order of the virtues | A live-coded trial on stage: the agent is tempted, and I make all the music. The devil doesn't *sing*. Waits until Speculum can stream a trial live |
+| `de-arte-dubitandi` | On the art of doubting | Research: does an agent know when to say "I don't know" or "you decide"? Certain of *nothing*, useful anyway. Waits until Probatio has a working trial format |
+| `lingua-ignota` | Unknown language | Two agents invent a language through a tiny channel |
+| `pseudomonarchia-daemonum` | False monarchy of demons | A catalogue of prompt injections and failure modes. Starts as a list inside Probatio |
+| `tabula-smaragdina` | The emerald tablet | The same agent in Copilot, Claude Code and Homunculus |
+| `hortus-deliciarum` | Garden of delights | A walled garden of p5.js sketches |
+
+## Retired
+
+| Book | Where it went |
+|---|---|
+| `claude-lab` | Merged into `arcanum-artifex` |
+
+## How the agentic books connect
+
+Homunculus runs the agent. Probatio judges it. Clavis carries the verdict.
+Liber proposes the fix. Arcanum holds the better agent, and Malleus checks it again.
+Speculum watches. Ratio weighs what it saw. Memoria decides what is carried into the next session.
+Grammatica asks why any of it works. Familiaris asks what it does to me,
+and puts the habits worth trying into my agents' instructions.
