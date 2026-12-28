@@ -1,7 +1,22 @@
 # Bibliotheca
 
-A workspace of separate projects. Every folder is a "book": its own project,
-with its own git repository once it has one. These rules apply to all books.
+A workspace of separate projects. Every book folder is its own project, called a
+"book". These rules apply to all books.
+
+## Repositories
+
+- Every book always gets its own git repository and its own GitHub remote. The
+  rules in `INDEX.md` say when. Until then its work is not committed anywhere,
+  and never to the root.
+- The root is a separate, private repository, `MarieLynneBlock/bibliotheca`. It
+  tracks only the shared files named in `.gitignore`, never a book's files.
+- Never add a book to the root: not with `git add -f`, not as a submodule or
+  subtree, and not by loosening `.gitignore`. Never point a book at the root's
+  remote.
+- Commit and push a book's work from inside that book. Commit to the root only
+  for shared files.
+- `sync.sh` clones or updates every book linked in `README.md`. When a book gets
+  its GitHub repository, add its link there.
 
 ## Before you work
 
@@ -41,13 +56,10 @@ A book's own instructions win over this file.
 
 ## Git
 
-- The workspace root is a small repository of its own. It tracks only the shared
-  files named in `.gitignore`. Books stay in their own repositories: never add
-  one to the root, not with `git add -f` and not as a submodule.
 - Before any git command that changes something, run
   `git rev-parse --show-toplevel` and check that it prints the folder you mean:
-  the book's for a book, the root's for shared files. A book without its own
-  `.git` falls through to the root.
+  the book's for a book, the root's for shared files. If a book has no `.git`
+  yet, git falls through to the root: stop and ask, do not commit there.
 - Do not run `git init`, commit or push unless asked.
 
 Before each of these, read its file. Paths start at the bibliotheca root, the

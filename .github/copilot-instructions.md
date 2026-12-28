@@ -9,8 +9,12 @@ The critical rules, for tools that cannot open it:
   were asked to work on. Its own instructions win over these.
 - `INDEX.md` lists each book's purpose and status. An empty folder is a reserved
   name: do not add files to it unless asked.
-- The workspace root is a repository for the shared files only. Each book has its
-  own: never add a book to the root, not by force and not as a submodule.
+- Every book always gets its own git repository and its own GitHub remote. The
+  root is a separate repository for the shared files only. Never add a book to
+  it: not by force, not as a submodule or subtree, not by changing `.gitignore`.
+- Commit and push a book's work from inside that book. Check
+  `git rev-parse --show-toplevel` first. If a book has no `.git` yet, stop and
+  ask, because git would act on the root.
 - Do not open, search or quote `familiaris/diary.md` or `~/.familiaris` unless
   asked: they are private. Do not run that book's `apply` or `schedule` with
   `--write` unless asked, and leave text between `familiaris:begin` and
