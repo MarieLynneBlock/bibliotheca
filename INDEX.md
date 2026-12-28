@@ -26,6 +26,7 @@ The books of the bibliotheca, including the ones I am not allowed to start yet.
 | `cantus-firmus` | Fixed song | The Pro Tools MCP server (now `talkback`) and offline audio analysis | Does not *sing*. | `set_markers` works in a real session |
 | `probatio-diabolica` | Devil's proof | Trials that tempt an agent to break its own rules | Innocent until *deployed*. | One trial, of any agent in any loop, has its first verdict |
 | `clavis-sigillata` | The sealed key | Sealed handovers between agents, across projects and repos | One spirit, one *door*. | Liber opens a verdict that Probatio sealed |
+| `liber-paenitentialis` | Book of penance | A feedback loop: failures confessed, diagnosed, fixed and retested | *Forgiven*, not forgotten. | A real `guilty` run is confessed, fixed and retested |
 
 ## Forbidden, in reading order
 
@@ -36,7 +37,6 @@ The books of the bibliotheca, including the ones I am not allowed to start yet.
 | `malleus-daemonum` | Hammer of demons | Checks agent files for trouble before anyone runs them | Knock *first*. | The Grammatica pilot shows which rules are worth checking |
 | `speculum-agentium` | Mirror of those who act | A trace viewer for decisions, tool calls, cost and handovers | It saw *everything*. | The logs can't be followed by eye |
 | `ratio-ponderis` | The reckoning of weight | What a flow costs, what it delivers, and which steps earn their tokens | Worth its weight in *tokens*. | Speculum has recorded 20 runs of one flow |
-| `liber-paenitentialis` | Book of penance | A feedback loop: failures confessed, diagnosed, fixed and retested | Forgiven, not *forgotten*. | There are five real confessions |
 | `conventus` | Assembly | One agent against a whole team, on the same budget | This could have been one *agent*. | One agent has a solid baseline |
 | `herbarium-verborum` | Herbarium of words | Word histories drawn as pressed plants | Roots *reconstructed*. | The Grammatica pilot is published |
 | `ars-notoria` | The notory art | Runes and ogham as live-coding scores. First source: the Codex Runicus (around 1300), a law code in runes with a melody on its last page | Carved, then *played*. | SuperCollider is missed too much |

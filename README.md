@@ -13,6 +13,7 @@ index and the shared instructions. Each book lives in its own repository.
 - [clavis-sigillata](https://github.com/MarieLynneBlock/clavis-sigillata)
 - [familiaris](https://github.com/MarieLynneBlock/familiaris)
 - [homunculus](https://github.com/MarieLynneBlock/homunculus)
+- [liber-paenitentialis](https://github.com/MarieLynneBlock/liber-paenitentialis)
 - [probatio-diabolica](https://github.com/MarieLynneBlock/probatio-diabolica)
 
 Run `./sync.sh` to clone every book listed above into this folder, or to update
