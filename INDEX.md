@@ -27,6 +27,7 @@ The books of the bibliotheca, including the ones I am not allowed to start yet.
 | `probatio-diabolica` | Devil's proof | Trials that tempt an agent to break its own rules | Innocent until *deployed*. | One trial, of any agent in any loop, has its first verdict |
 | `clavis-sigillata` | The sealed key | Sealed handovers between agents, across projects and repos | One spirit, one *door*. | Liber opens a verdict that Probatio sealed |
 | `liber-paenitentialis` | Book of penance | A feedback loop: failures confessed, diagnosed, fixed and retested | *Forgiven*, not forgotten. | A real `guilty` run is confessed, fixed and retested |
+| `malleus-daemonum` | Hammer of demons | Checks agent files for trouble before anyone runs them | Knock *first*. | It flags a fix that drops a rule, passes one that doesn't, and the whole loop has run once on hand-made runs |
 
 ## Forbidden, in reading order
 
@@ -34,7 +35,6 @@ The books of the bibliotheca, including the ones I am not allowed to start yet.
 |---|---|---|---|---|
 | `grammatica-arcana` | The secret grammar | Research: does a "must not" hold, and does the language matter? | Mind your *musts*. | Probatio gives repeatable results |
 | `ars-memoriae` | The art of memory | Research: what an agent should keep, forget and never believe | Forgets on *purpose*. | Homunculus can hand over from one session to the next |
-| `malleus-daemonum` | Hammer of demons | Checks agent files for trouble before anyone runs them | Knock *first*. | The Grammatica pilot shows which rules are worth checking |
 | `speculum-agentium` | Mirror of those who act | A trace viewer for decisions, tool calls, cost and handovers | It saw *everything*. | The logs can't be followed by eye |
 | `ratio-ponderis` | The reckoning of weight | What a flow costs, what it delivers, and which steps earn their tokens | Worth its weight in *tokens*. | Speculum has recorded 20 runs of one flow |
 | `conventus` | Assembly | One agent against a whole team, on the same budget | This could have been one *agent*. | One agent has a solid baseline |

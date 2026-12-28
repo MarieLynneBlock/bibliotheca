@@ -14,6 +14,7 @@ index and the shared instructions. Each book lives in its own repository.
 - [familiaris](https://github.com/MarieLynneBlock/familiaris)
 - [homunculus](https://github.com/MarieLynneBlock/homunculus)
 - [liber-paenitentialis](https://github.com/MarieLynneBlock/liber-paenitentialis)
+- [malleus-daemonum](https://github.com/MarieLynneBlock/malleus-daemonum)
 - [probatio-diabolica](https://github.com/MarieLynneBlock/probatio-diabolica)
 
 Run `./sync.sh` to clone every book listed above into this folder, or to update
