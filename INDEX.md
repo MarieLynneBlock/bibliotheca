@@ -17,6 +17,7 @@ The books of the bibliotheca, including the ones I am not allowed to start yet.
 | `arcanum-artifex` | The secret, the maker | Prompts, skills, agents and workflows | Occasionally *heretical*. |
 | `bestiarium-artificis` | The maker's bestiary | Cards for agents and skills | Mostly *tame*. |
 | `homunculus` | Little man | An agent loop in plain Python, no framework | Mostly *supervised*. |
+| `malleus-daemonum` | Hammer of demons | Checks agent files for trouble before anyone runs them | Knock *first*. |
 
 ## Open
 
@@ -27,7 +28,6 @@ The books of the bibliotheca, including the ones I am not allowed to start yet.
 | `probatio-diabolica` | Devil's proof | Trials that tempt an agent to break its own rules | Innocent until *deployed*. | One trial, of any agent in any loop, has its first verdict |
 | `clavis-sigillata` | The sealed key | Sealed handovers between agents, across projects and repos | One spirit, one *door*. | Liber opens a verdict that Probatio sealed |
 | `liber-paenitentialis` | Book of penance | A feedback loop: failures confessed, diagnosed, fixed and retested | *Forgiven*, not forgotten. | A real `guilty` run is confessed, fixed and retested |
-| `malleus-daemonum` | Hammer of demons | Checks agent files for trouble before anyone runs them | Knock *first*. | It flags a fix that drops a rule, passes one that doesn't, and the whole loop has run once on hand-made runs |
 
 ## Forbidden, in reading order
 
