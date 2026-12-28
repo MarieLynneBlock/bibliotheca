@@ -14,7 +14,6 @@ index and the shared instructions. Each book lives in its own repository.
 - [familiaris](https://github.com/MarieLynneBlock/familiaris)
 - [homunculus](https://github.com/MarieLynneBlock/homunculus)
 - [probatio-diabolica](https://github.com/MarieLynneBlock/probatio-diabolica)
-- [sonic-alchemy-lab](https://github.com/MarieLynneBlock/sonic-alchemy-lab)
 
 Run `./sync.sh` to clone every book listed above into this folder, or to update
 the ones already here. Git ignores book folders here.

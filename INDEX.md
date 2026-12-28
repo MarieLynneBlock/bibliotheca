@@ -16,7 +16,6 @@ The books of the bibliotheca, including the ones I am not allowed to start yet.
 |---|---|---|---|
 | `arcanum-artifex` | The secret, the maker | Prompts, skills, agents and workflows | Occasionally *heretical*. |
 | `bestiarium-artificis` | The maker's bestiary | Cards for agents and skills | Mostly *tame*. |
-| `sonic-alchemy-lab` | Already in English | Research notebooks for sound and music analysis | Sound, *distilled*. |
 | `homunculus` | Little man | An agent loop in plain Python, no framework | Mostly *supervised*. |
 
 ## Open
