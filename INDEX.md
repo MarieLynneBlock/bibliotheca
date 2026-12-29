@@ -10,6 +10,8 @@ The books of the bibliotheca, including the ones I am not allowed to start yet.
    `homunculus` may also reopen beside them, for its second version only.
 2. A new idea gets one line here, not a new repo.
 3. A book gets its repo, banner and place on the shelf when its first version works.
+4. Everything that is maintained separately becomes a separate book.
+5. The books own the checks. A tool may enforce them, but never has the last word.
 
 ## On the shelf
 
