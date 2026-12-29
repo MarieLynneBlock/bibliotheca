@@ -7,7 +7,7 @@ The books of the bibliotheca, including the ones I am not allowed to start yet.
 1. Two books open at once: one agentic, one creative. `familiaris` stays open beside them, because it is a habit and not a project to finish.
    Exception, until the agentic loop closes: `clavis-sigillata`, `liber-paenitentialis` and `malleus-daemonum`
    may open one after another, beside the books already open and before their release condition is met.
-   `homunculus`, `liber-paenitentialis` and `clavis-sigillata` may also reopen beside them, for their second version only.
+   `homunculus` and `clavis-sigillata` may also reopen beside them, for their second version only.
    The loop closes when one real failure has been confessed, fixed and passed by Catena.
 2. A new idea gets one line here, not a new repo.
 3. A book gets its repo, banner and place on the shelf when its first version works.
@@ -31,7 +31,7 @@ The books of the bibliotheca, including the ones I am not allowed to start yet.
 | `cantus-firmus` | Fixed song | The Pro Tools MCP server (now `talkback`) and offline audio analysis | Does not *sing*. | `set_markers` works in a real session |
 | `probatio-diabolica` | Devil's proof | Trials that tempt an agent to break its own rules | Innocent until *deployed*. | One trial, of any agent in any loop, has its first verdict |
 | `clavis-sigillata` | The sealed key | Sealed handovers between agents, across projects and repos | One spirit, one *door*. | Liber opens a verdict that Probatio sealed |
-| `liber-paenitentialis` | Book of penance | A feedback loop: failures confessed, diagnosed, fixed and retested | *Forgiven*, not forgotten. | A real failure is confessed, fixed and retested: a `guilty` run, or a job that Lapis failed |
+| `liber-paenitentialis` | Book of penance | A feedback loop: failures confessed, diagnosed, fixed and retested | *Forgiven*, not forgotten. | It accepts a `guilty` run and a job that Lapis failed, and one real failure of either kind is confessed, fixed and retested |
 
 ## Next steps for the agentic loop, in order
 
@@ -39,7 +39,7 @@ The books of the bibliotheca, including the ones I am not allowed to start yet.
 |---|---|---|---|
 | 1 | `lapis-lydius` | One task, with checks in plain code that the job was done | An agent that keeps every rule but does nothing fails |
 | 2 | `homunculus` | Second version: a budget limit, a gate that allows, refuses or asks, and a handover to the next session | A run stops when its budget is gone, the gate refuses what is never allowed and asks me only at chosen points, I review all changes once at the end, and a new session picks up where the last one stopped. Probatio's copy has the same budget limit |
-| 3 | `liber-paenitentialis` | Second version: it also accepts a job that Lapis failed, not only a broken rule | A run that kept every rule but did not do the job is confessed, fixed and retested |
+| 3 | `liber-paenitentialis` | The last part of the first version: it also accepts a job that Lapis failed, not only a broken rule | Its first version is done, as described under Open |
 | 4 | `clavis-sigillata` | Second version: a letter opens once, returns a receipt and says what the receiver may do | The sender has a receipt that names the letter and who opened it, and a second opening is refused |
 | 5 | `acta-agentium` | One log format, and one id for each piece of work | From one id I can find the log, the verdicts, the letter and the confession of a run, and a planted secret stays out of the shared log |
 | 6 | `catena-aurea` | The chain of Malleus, Probatio and Lapis, which sends a failed run to Liber through Clavis | One command runs them in order, reads each verdict, stops at the first failure, sends that run to Liber and gets Liber's receipt back. Run again, it sees the receipt and sends nothing twice. A fix that passed is copied back to Arcanum |
