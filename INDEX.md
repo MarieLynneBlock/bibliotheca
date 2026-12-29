@@ -8,6 +8,7 @@ The books of the bibliotheca, including the ones I am not allowed to start yet.
    Exception, until the agentic loop closes: `clavis-sigillata`, `liber-paenitentialis` and `malleus-daemonum`
    may open one after another, beside the books already open and before their release condition is met.
    `homunculus` and `liber-paenitentialis` may also reopen beside them, for their second version only.
+   The loop closes when one real failure has been confessed, fixed and passed by Catena.
 2. A new idea gets one line here, not a new repo.
 3. A book gets its repo, banner and place on the shelf when its first version works.
 4. Everything that is maintained separately becomes a separate book.
