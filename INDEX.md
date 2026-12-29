@@ -41,7 +41,7 @@ The books of the bibliotheca, including the ones I am not allowed to start yet.
 | 2 | `homunculus` | Second version: a budget limit, a gate that allows, refuses or asks, and a handover to the next session | A run stops when its budget is gone, the gate refuses what is never allowed and asks me only at chosen points, I review all changes once at the end, and a new session picks up where the last one stopped. Probatio's copy has the same budget limit |
 | 3 | `liber-paenitentialis` | Second version: it also accepts a job that Lapis failed, not only a broken rule | A run that kept every rule but did not do the job is confessed, fixed and retested |
 | 4 | `clavis-sigillata` | Second version: a letter opens once, returns a receipt and says what the receiver may do | The sender has a receipt that names the letter and who opened it, and a second opening is refused |
-| 5 | `catena-aurea` | The chain of Malleus, Probatio and Lapis, which hands a failed run to Liber | One command runs them in order, reads each verdict, stops at the first failure, gives that run to Liber and can safely be run again. A fix that passed is copied back to Arcanum |
+| 5 | `catena-aurea` | The chain of Malleus, Probatio and Lapis, which sends a failed run to Liber through Clavis | One command runs them in order, reads each verdict, stops at the first failure, sends that run to Liber and gets Liber's receipt back. Run again, it sees the receipt and sends nothing twice. A fix that passed is copied back to Arcanum |
 | 6 | `circulus-magicus` | The gate from Homunculus as its own book, with an adapter for a second tool | The same check refuses the same action in both tools, and its tests cover a crash, a timeout and a write through the shell |
 
 ## The route for work made by others
@@ -131,7 +131,7 @@ Ideas from the research into agentic workflows. Nothing here is decided.
 | Book | Means | Holds | Tagline | Released when |
 |---|---|---|---|---|
 | `lapis-lydius` | The Lydian stone, a touchstone that tests gold | Tasks with a known good answer, and checks in plain code that the job was done | All that *glitters*. | An agentic place is free under rule 1 |
-| `catena-aurea` | The golden chain | The script that runs Malleus, Probatio and Lapis in order, outside the agent, and hands a failed run to Liber | Only as strong as its weakest *link*. | Lapis gives verdicts |
+| `catena-aurea` | The golden chain | The script that runs Malleus, Probatio and Lapis in order, outside the agent, and sends a failed run to Liber through Clavis | Only as strong as its weakest *link*. | Lapis gives verdicts |
 | `circulus-magicus` | The magic circle | Rules as locks: one check that allows, refuses or asks, with a small adapter for each tool (Homunculus, Claude Code, Copilot) | Stay *inside*. | The gate works in Homunculus and a second tool needs it |
 | `custos-liminis` | Guardian of the threshold | Agents, skills and frameworks made by others: what the whole package can do, how its parts work together, and my decision to take all, some or none of it. Every new version starts again | Wipe your *feet*. | I want to use the first outside framework in real work |
 | `pseudomonarchia-daemonum` | False monarchy of demons | A catalogue of prompt injections and failure modes. Starts as a list inside Probatio, before an agent reads the web or other people's repositories | Know them by *name*. | The list has outgrown Probatio |
@@ -165,7 +165,7 @@ Ideas from the research into agentic workflows. Nothing here is decided.
 Custos lists what others made, Malleus, Probatio and Lapis test it, and I decide what comes in.
 Homunculus runs the agent, and Circulus keeps it inside its rules.
 Probatio judges whether it kept them. Lapis judges whether the job was done.
-Catena runs the checks in order, stops at the first failure and hands the run to Liber.
+Catena runs the checks in order, stops at the first failure and sends the run to Liber.
 Clavis carries the run and brings back a receipt. Liber records the cause and the fix, for a broken rule and for a job not done.
 Malleus checks the changed agent, and the trial runs again. Arcanum gets the fix once it has passed.
 Ratio suggests the budget. Temperantia holds the agent to it.
