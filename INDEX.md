@@ -38,9 +38,9 @@ The books of the bibliotheca, including the ones I am not allowed to start yet.
 | Step | Book | What it adds | Done when |
 |---|---|---|---|
 | 1 | `lapis-lydius` | One task, with checks in plain code that the job was done | An agent that keeps every rule but does nothing fails |
-| 2 | `homunculus` | Second version: a budget limit, a gate that allows, refuses or asks, and a handover to the next session | A run stops when its budget is gone, the gate refuses what is never allowed and asks me only at chosen points, I review all changes once at the end, and a new session picks up where the last one stopped |
+| 2 | `homunculus` | Second version: a budget limit, a gate that allows, refuses or asks, and a handover to the next session | A run stops when its budget is gone, the gate refuses what is never allowed and asks me only at chosen points, I review all changes once at the end, and a new session picks up where the last one stopped. Probatio's copy has the same budget limit |
 | 3 | `liber-paenitentialis` | Second version: it also accepts a job that Lapis failed, not only a broken rule | A run that kept every rule but did not do the job is confessed, fixed and retested |
-| 4 | `catena-aurea` | The chain of Malleus, Probatio and Lapis, which hands a failed run to Liber | One command runs them in order, reads each verdict, stops at the first failure, gives that run to Liber and can safely be run again |
+| 4 | `catena-aurea` | The chain of Malleus, Probatio and Lapis, which hands a failed run to Liber | One command runs them in order, reads each verdict, stops at the first failure, gives that run to Liber and can safely be run again. A fix that passed is copied back to Arcanum |
 | 5 | `circulus-magicus` | The gate from Homunculus as its own book, with an adapter for a second tool | The same check refuses the same action in both tools, and its tests cover a crash, a timeout and a write through the shell |
 
 ## To repair
@@ -149,7 +149,7 @@ Homunculus runs the agent, and Circulus keeps it inside its rules.
 Probatio judges whether it kept them. Lapis judges whether the job was done.
 Catena runs the checks in order, stops at the first failure and hands the run to Liber.
 Clavis carries the verdict. Liber records the cause and the fix, for a broken rule and for a job not done.
-Arcanum holds the better agent, and Malleus checks it again.
+Malleus checks the changed agent, and the trial runs again. Arcanum gets the fix once it has passed.
 Ratio suggests the budget. Temperantia holds the agent to it.
 Speculum watches. Ratio weighs the logs. Memoria decides what is carried into the next session.
 Grammatica asks why any of it works. Familiaris asks what it does to me,
