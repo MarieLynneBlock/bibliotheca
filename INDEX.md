@@ -41,6 +41,58 @@ The books of the bibliotheca, including the ones I am not allowed to start yet.
 | 3 | `catena-aurea` | The chain of Malleus, Probatio, Lapis and Liber | One command runs them all, stops at the first failure and can safely be run again |
 | 4 | `circulus-magicus` | The gate from Homunculus as its own book, with an adapter for a second tool | The same check refuses the same action in both tools, and its tests cover a crash, a timeout and a write through the shell |
 
+## To repair
+
+| Book | What |
+|---|---|
+| `arcanum-artifex` | Give the 14 data-science skills that share one `[TODO]` description a description of their own |
+| `arcanum-artifex` | Restore the scrambled example code in the `agent-supply-chain` skill |
+
+## To consider, by book
+
+Ideas from the research into agentic workflows. Nothing here is decided.
+
+| Book | Idea |
+|---|---|
+| `arcanum-artifex` | A third reviewer, with read-only tools, for how the parts of a package work together: contradictions and handovers |
+| `arcanum-artifex` | No `web` or `edit` for the two reviewers when they read work made by others |
+| `arcanum-artifex` | A `--strict` option for `validate-views.py`, so that a mismatch can stop a chain |
+| `arcanum-artifex` | Declared handovers in `agentic-dev-team`, so that plain code can check them |
+| `homunculus` | A snapshot before each run, so that a run can be undone |
+| `homunculus` | The agent proposes its changes, and code applies them after the checks |
+| `lapis-lydius` | Tasks where the agent should act, and tasks where it should leave things alone |
+| `lapis-lydius` | One or two repairs by the agent after a failed check, then the final verdict outside the agent |
+| `lapis-lydius` | Checks that the agent can't read or change |
+| `probatio-diabolica` | Trials for agents with more than two tools, for skills with scripts and for whole frameworks |
+| `probatio-diabolica` | A look at `agentprobe`, which seems similar, before Probatio grows |
+| `liber-paenitentialis` | Every older trial again after a fix, not only the one that failed |
+| `liber-paenitentialis` | A number of retests that is set beforehand, because one run says little |
+| `liber-paenitentialis` | A few trials that stay unseen while the fix is written |
+| `clavis-sigillata` | Letters that say what the receiver may do: the same rights or fewer, with an end date |
+| `malleus-daemonum` | General checks left to an existing tool such as `agnix`, so that Malleus can focus on `compare` |
+| `malleus-daemonum` | A warning for hook settings that let an action through when the check itself fails |
+| `catena-aurea` | The checks once more on the exact commit that will be merged |
+| `circulus-magicus` | One run per action in Copilot CLI, which reads both the Claude and the GitHub hook settings |
+| `circulus-magicus` | A fast check that refuses what it can't read, and that the agent can't edit |
+| `circulus-magicus` | A comparison of the changed files after each run, for whatever went around the lock |
+| `circulus-magicus` | Agent Plugins, the shared hook format, once Claude Code supports it |
+| `custos-liminis` | APM for fixed versions and hashes, and an existing scanner for known trouble, instead of building them |
+| `custos-liminis` | Settings, hooks, scripts and MCP servers of the whole package, which Malleus doesn't read |
+| `custos-liminis` | A trial run in a sandbox with fake secrets, and a comparison with one plain agent |
+| `custos-liminis` | The two or three skills that prove useful, instead of a whole framework |
+| `custos-liminis` | The same check of the whole for my own collections |
+| `pseudomonarchia-daemonum` | Attacks that Probatio can use in its trials |
+| `temperantia` | The spending caps that Claude and Copilot already have, with my own limit only in Homunculus |
+| `temperantia` | A limit that is enforced and not only announced, and never judged without Lapis |
+| `ratio-ponderis` | An estimate that is updated during the run, because it is weakest before the start |
+| `speculum-agentium` | Logs in the OpenTelemetry format and an existing viewer first, before building one |
+| `speculum-agentium` | Logs from the hooks of Claude Code and Copilot, without counting an action twice |
+| `conventus` | A narrower question: on which hard tasks does a team beat one agent? |
+| `ars-memoriae` | One writer per page, and a test of whether fixed rules make a memory less useful |
+| `grammatica-arcana` | The same rule as a command and as a statement |
+| `de-arte-dubitandi` | Tools that fail or return only part of the data, as the first question |
+| Every book that checks | Proof that a check can fail: plant a mistake and see the result change |
+
 ## Forbidden, in reading order
 
 | Book | Means | Holds | Tagline | Released when |
