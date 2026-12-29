@@ -48,6 +48,7 @@ The books of the bibliotheca, including the ones I am not allowed to start yet.
 | `lapis-lydius` | The Lydian stone, a touchstone that tests gold | Tasks with a known good answer, and checks in plain code that the job was done | All that *glitters*. | An agentic place is free under rule 1 |
 | `catena-aurea` | The golden chain | The script that runs Malleus, Probatio, Lapis and Liber in order, outside the agent | Only as strong as its weakest *link*. | Lapis gives verdicts |
 | `circulus-magicus` | The magic circle | Rules as locks: one check that allows, refuses or asks, with a small adapter for each tool (Homunculus, Claude Code, Copilot) | Stay *inside*. | The gate works in Homunculus and a second tool needs it |
+| `custos-liminis` | Guardian of the threshold | Agents, skills and frameworks made by others: what the whole package can do, how its parts work together, and my decision to take all, some or none of it. Every new version starts again | Wipe your *feet*. | I want to use the first outside framework in real work |
 | `pseudomonarchia-daemonum` | False monarchy of demons | A catalogue of prompt injections and failure modes. Starts as a list inside Probatio | Know them by *name*. | An agent is about to read the web or other people's repositories |
 | `grammatica-arcana` | The secret grammar | Research: does a "must not" hold, and does the language matter? | Mind your *musts*. | Probatio gives repeatable results |
 | `ars-memoriae` | The art of memory | Research: what an agent should keep, forget and never believe | Forgets on *purpose*. | Homunculus can hand over from one session to the next |
@@ -76,6 +77,7 @@ The books of the bibliotheca, including the ones I am not allowed to start yet.
 
 ## How the agentic books connect
 
+Custos checks what others made, part by part and as a whole, before I let it in.
 Homunculus runs the agent, and Circulus keeps it inside its rules.
 Probatio judges whether it kept them. Lapis judges whether the job was done.
 Clavis carries the verdict. Liber proposes the fix.
