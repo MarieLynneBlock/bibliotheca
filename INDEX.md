@@ -36,14 +36,18 @@ The books of the bibliotheca, including the ones I am not allowed to start yet.
 
 | Step | Book | What it adds | Done when |
 |---|---|---|---|
-| 1 | `probatio-diabolica` | A check in plain code that the job was done, judged apart from the rule | An agent that keeps the rule but does nothing no longer passes |
-| 2 | `homunculus` | Second version: a budget limit, my approval before an edit is applied, and a handover to the next session | A run stops when its budget is gone, no edit lands without my approval, and a new session picks up where the last one stopped |
-| 3 | `arcanum-artifex` | A workflow that chains Malleus, Probatio and Liber in plain code | One command runs all three and stops at the first failure |
+| 1 | `lapis-lydius` | One task, with checks in plain code that the job was done | An agent that keeps every rule but does nothing fails |
+| 2 | `homunculus` | Second version: a budget limit, a gate that allows, refuses or asks, and a handover to the next session | A run stops when its budget is gone, the gate refuses what is never allowed and asks me only at chosen points, I review all changes once at the end, and a new session picks up where the last one stopped |
+| 3 | `catena-aurea` | The chain of Malleus, Probatio, Lapis and Liber | One command runs them all, stops at the first failure and can safely be run again |
+| 4 | `circulus-magicus` | The gate from Homunculus as its own book, with an adapter for a second tool | The same check refuses the same action in both tools, and its tests cover a crash, a timeout and a write through the shell |
 
 ## Forbidden, in reading order
 
 | Book | Means | Holds | Tagline | Released when |
 |---|---|---|---|---|
+| `lapis-lydius` | The Lydian stone, a touchstone that tests gold | Tasks with a known good answer, and checks in plain code that the job was done | All that *glitters*. | An agentic place is free under rule 1 |
+| `catena-aurea` | The golden chain | The script that runs Malleus, Probatio, Lapis and Liber in order, outside the agent | Only as strong as its weakest *link*. | Lapis gives verdicts |
+| `circulus-magicus` | The magic circle | Rules as locks: one check that allows, refuses or asks, with a small adapter for each tool (Homunculus, Claude Code, Copilot) | Stay *inside*. | The gate works in Homunculus and a second tool needs it |
 | `grammatica-arcana` | The secret grammar | Research: does a "must not" hold, and does the language matter? | Mind your *musts*. | Probatio gives repeatable results |
 | `ars-memoriae` | The art of memory | Research: what an agent should keep, forget and never believe | Forgets on *purpose*. | Homunculus can hand over from one session to the next |
 | `speculum-agentium` | Mirror of those who act | A trace viewer for decisions, tool calls, cost and handovers | It saw *everything*. | The logs can't be followed by eye |
@@ -72,8 +76,11 @@ The books of the bibliotheca, including the ones I am not allowed to start yet.
 
 ## How the agentic books connect
 
-Homunculus runs the agent. Probatio judges it. Clavis carries the verdict.
-Liber proposes the fix. Arcanum holds the better agent, and Malleus checks it again.
+Homunculus runs the agent, and Circulus keeps it inside its rules.
+Probatio judges whether it kept them. Lapis judges whether the job was done.
+Clavis carries the verdict. Liber proposes the fix.
+Arcanum holds the better agent, and Malleus checks it again.
+Catena runs the checks in order.
 Ratio suggests the budget. Temperantia holds the agent to it.
 Speculum watches. Ratio weighs what it saw. Memoria decides what is carried into the next session.
 Grammatica asks why any of it works. Familiaris asks what it does to me,
