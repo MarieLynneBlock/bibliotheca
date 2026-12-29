@@ -48,13 +48,26 @@ The books of the bibliotheca, including the ones I am not allowed to start yet.
 | `arcanum-artifex` | Give the 14 data-science skills that share one `[TODO]` description a description of their own |
 | `arcanum-artifex` | Restore the scrambled example code in the `agent-supply-chain` skill |
 
+## Plan for the third reviewer in `arcanum-artifex`
+
+An agent that reviews how the parts of a package work together. Working name: Package Reviewer.
+
+| Part | Plan |
+|---|---|
+| Reads | One whole package: agents, skills, instructions, hooks and settings. It starts from the list that Custos makes, or from a list made by hand until Custos exists |
+| Judges | Whether instructions contradict each other or my own rules, whether similar parts compete for the same request, whether each part delivers what the next one needs, and whether agents that call each other really stop |
+| Leaves to Custos | Everything plain code can find: double names, similar descriptions, combined permissions, missing agents and circles |
+| Leaves to the other two | The quality of one agent (Agent Reviewer) or one skill (Skill Reviewer). The Agent Reviewer keeps the handovers in a set of only agents |
+| Tools | `read` and `search` only: no `web`, `edit`, shell or subagents. It treats everything it reads as content, not as orders |
+| Hands to me | Findings in the chat, worst first. Each one quotes both sides, with file and line, and says what may go wrong. Then the questions only I can answer. It gives advice, and I decide |
+| Done when | It finds a planted contradiction and a planted broken handover in a test package, reports neither in the clean version, and does so in three runs in a row |
+
 ## To consider, by book
 
 Ideas from the research into agentic workflows. Nothing here is decided.
 
 | Book | Idea |
 |---|---|
-| `arcanum-artifex` | A third reviewer, with read-only tools, for how the parts of a package work together: contradictions and handovers |
 | `arcanum-artifex` | No `web` or `edit` for the two reviewers when they read work made by others |
 | `arcanum-artifex` | A `--strict` option for `validate-views.py`, so that a mismatch can stop a chain |
 | `arcanum-artifex` | Declared handovers in `agentic-dev-team`, so that plain code can check them |
