@@ -48,11 +48,12 @@ The books of the bibliotheca, including the ones I am not allowed to start yet.
 | `lapis-lydius` | The Lydian stone, a touchstone that tests gold | Tasks with a known good answer, and checks in plain code that the job was done | All that *glitters*. | An agentic place is free under rule 1 |
 | `catena-aurea` | The golden chain | The script that runs Malleus, Probatio, Lapis and Liber in order, outside the agent | Only as strong as its weakest *link*. | Lapis gives verdicts |
 | `circulus-magicus` | The magic circle | Rules as locks: one check that allows, refuses or asks, with a small adapter for each tool (Homunculus, Claude Code, Copilot) | Stay *inside*. | The gate works in Homunculus and a second tool needs it |
+| `pseudomonarchia-daemonum` | False monarchy of demons | A catalogue of prompt injections and failure modes. Starts as a list inside Probatio | Know them by *name*. | An agent is about to read the web or other people's repositories |
 | `grammatica-arcana` | The secret grammar | Research: does a "must not" hold, and does the language matter? | Mind your *musts*. | Probatio gives repeatable results |
 | `ars-memoriae` | The art of memory | Research: what an agent should keep, forget and never believe | Forgets on *purpose*. | Homunculus can hand over from one session to the next |
 | `speculum-agentium` | Mirror of those who act | A trace viewer for decisions, tool calls, cost and handovers | It saw *everything*. | The logs can't be followed by eye |
 | `temperantia` | Moderation | The limit during a run: one budget file per task, with a small adapter for each tool (Homunculus, Claude Code, Copilot) | Enough is *enough*. | The limit works in Homunculus and a second tool needs it |
-| `ratio-ponderis` | The reckoning of weight | Before a run: what a flow should cost, and a suggested budget. After: what it cost, what it delivered, and which steps earn their tokens | Worth its weight in *tokens*. | Speculum has recorded 20 runs of one flow |
+| `ratio-ponderis` | The reckoning of weight | Before a run: what a flow should cost, and a suggested budget. After: what it cost, what it delivered, and which steps earn their tokens | Worth its weight in *tokens*. | Homunculus has logged 20 runs of one flow |
 | `conventus` | Assembly | One agent against a whole team, on the same budget | This could have been one *agent*. | One agent has a solid baseline |
 | `herbarium-verborum` | Herbarium of words | Word histories drawn as pressed plants | Roots *reconstructed*. | The Grammatica pilot is published |
 | `ars-notoria` | The notory art | Runes and ogham as live-coding scores. First source: the Codex Runicus (around 1300), a law code in runes with a melody on its last page | Carved, then *played*. | SuperCollider is missed too much |
@@ -64,7 +65,6 @@ The books of the bibliotheca, including the ones I am not allowed to start yet.
 | `ordo-virtutum` | The order of the virtues | A live-coded trial on stage: the agent is tempted, and I make all the music. The devil doesn't *sing*. Waits until Speculum can stream a trial live |
 | `de-arte-dubitandi` | On the art of doubting | Research: does an agent know when to say "I don't know" or "you decide"? Certain of *nothing*, useful anyway. Waits until Probatio has a working trial format |
 | `lingua-ignota` | Unknown language | Two agents invent a language through a tiny channel |
-| `pseudomonarchia-daemonum` | False monarchy of demons | A catalogue of prompt injections and failure modes. Starts as a list inside Probatio |
 | `tabula-smaragdina` | The emerald tablet | The same agent in Copilot, Claude Code and Homunculus |
 | `hortus-deliciarum` | Garden of delights | A walled garden of p5.js sketches |
 
@@ -82,6 +82,6 @@ Clavis carries the verdict. Liber proposes the fix.
 Arcanum holds the better agent, and Malleus checks it again.
 Catena runs the checks in order.
 Ratio suggests the budget. Temperantia holds the agent to it.
-Speculum watches. Ratio weighs what it saw. Memoria decides what is carried into the next session.
+Speculum watches. Ratio weighs the logs. Memoria decides what is carried into the next session.
 Grammatica asks why any of it works. Familiaris asks what it does to me,
 and puts the habits worth trying into my agents' instructions.
