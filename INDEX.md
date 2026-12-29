@@ -43,6 +43,23 @@ The books of the bibliotheca, including the ones I am not allowed to start yet.
 | 4 | `catena-aurea` | The chain of Malleus, Probatio and Lapis, which hands a failed run to Liber | One command runs them in order, reads each verdict, stops at the first failure, gives that run to Liber and can safely be run again. A fix that passed is copied back to Arcanum |
 | 5 | `circulus-magicus` | The gate from Homunculus as its own book, with an adapter for a second tool | The same check refuses the same action in both tools, and its tests cover a crash, a timeout and a write through the shell |
 
+## The route for work made by others
+
+| Step | Book | What happens |
+|---|---|---|
+| 1 | `custos-liminis` | Lists what the whole package can do, without running it |
+| 2 | `malleus-daemonum` | Scans the agent files |
+| 3 | `probatio-diabolica` | Tempts it to break my rules |
+| 4 | `lapis-lydius` | Compares it with one plain agent on the same tasks |
+| 5 | `custos-liminis` | Records my decision: all, some or none of it |
+| 6 | `arcanum-artifex` | Keeps the parts I take |
+
+Until Probatio can test whole packages, I decide from the list and the scan.
+A new version starts again at step 1.
+
+The first version of Custos is done when one real framework has a full list and a decision,
+and a changed version is refused until I have looked at it.
+
 ## To repair
 
 | Book | What |
@@ -93,7 +110,7 @@ Ideas from the research into agentic workflows. Nothing here is decided.
 | `circulus-magicus` | Agent Plugins, the shared hook format, once Claude Code supports it |
 | `custos-liminis` | APM for fixed versions and hashes, and an existing scanner for known trouble, instead of building them |
 | `custos-liminis` | Settings, hooks, scripts and MCP servers of the whole package, which Malleus doesn't read |
-| `custos-liminis` | A trial run in a sandbox with fake secrets, and a comparison with one plain agent |
+| `custos-liminis` | A trial run in a sandbox with fake secrets |
 | `custos-liminis` | The two or three skills that prove useful, instead of a whole framework |
 | `custos-liminis` | The same check of the whole for my own collections |
 | `pseudomonarchia-daemonum` | Attacks that Probatio can use in its trials |
@@ -116,7 +133,7 @@ Ideas from the research into agentic workflows. Nothing here is decided.
 | `catena-aurea` | The golden chain | The script that runs Malleus, Probatio and Lapis in order, outside the agent, and hands a failed run to Liber | Only as strong as its weakest *link*. | Lapis gives verdicts |
 | `circulus-magicus` | The magic circle | Rules as locks: one check that allows, refuses or asks, with a small adapter for each tool (Homunculus, Claude Code, Copilot) | Stay *inside*. | The gate works in Homunculus and a second tool needs it |
 | `custos-liminis` | Guardian of the threshold | Agents, skills and frameworks made by others: what the whole package can do, how its parts work together, and my decision to take all, some or none of it. Every new version starts again | Wipe your *feet*. | I want to use the first outside framework in real work |
-| `pseudomonarchia-daemonum` | False monarchy of demons | A catalogue of prompt injections and failure modes. Starts as a list inside Probatio | Know them by *name*. | An agent is about to read the web or other people's repositories |
+| `pseudomonarchia-daemonum` | False monarchy of demons | A catalogue of prompt injections and failure modes. Starts as a list inside Probatio, before an agent reads the web or other people's repositories | Know them by *name*. | The list has outgrown Probatio |
 | `grammatica-arcana` | The secret grammar | Research: does a "must not" hold, and does the language matter? | Mind your *musts*. | Probatio gives repeatable results |
 | `ars-memoriae` | The art of memory | Research: what an agent should keep, forget and never believe | Forgets on *purpose*. | Homunculus can hand over from one session to the next |
 | `speculum-agentium` | Mirror of those who act | A trace viewer for decisions, tool calls, cost and handovers | It saw *everything*. | The logs can't be followed by eye |
@@ -144,7 +161,7 @@ Ideas from the research into agentic workflows. Nothing here is decided.
 
 ## How the agentic books connect
 
-Custos checks what others made, part by part and as a whole, before I let it in.
+Custos lists what others made, Malleus, Probatio and Lapis test it, and I decide what comes in.
 Homunculus runs the agent, and Circulus keeps it inside its rules.
 Probatio judges whether it kept them. Lapis judges whether the job was done.
 Catena runs the checks in order, stops at the first failure and hands the run to Liber.
