@@ -36,7 +36,8 @@ The books of the bibliotheca, including the ones I am not allowed to start yet.
 | `grammatica-arcana` | The secret grammar | Research: does a "must not" hold, and does the language matter? | Mind your *musts*. | Probatio gives repeatable results |
 | `ars-memoriae` | The art of memory | Research: what an agent should keep, forget and never believe | Forgets on *purpose*. | Homunculus can hand over from one session to the next |
 | `speculum-agentium` | Mirror of those who act | A trace viewer for decisions, tool calls, cost and handovers | It saw *everything*. | The logs can't be followed by eye |
-| `ratio-ponderis` | The reckoning of weight | What a flow costs, what it delivers, and which steps earn their tokens | Worth its weight in *tokens*. | Speculum has recorded 20 runs of one flow |
+| `temperantia` | Moderation | The limit during a run: one budget file per task, with a small adapter for each tool (Homunculus, Claude Code, Copilot) | Enough is *enough*. | The limit works in Homunculus and a second tool needs it |
+| `ratio-ponderis` | The reckoning of weight | Before a run: what a flow should cost, and a suggested budget. After: what it cost, what it delivered, and which steps earn their tokens | Worth its weight in *tokens*. | Speculum has recorded 20 runs of one flow |
 | `conventus` | Assembly | One agent against a whole team, on the same budget | This could have been one *agent*. | One agent has a solid baseline |
 | `herbarium-verborum` | Herbarium of words | Word histories drawn as pressed plants | Roots *reconstructed*. | The Grammatica pilot is published |
 | `ars-notoria` | The notory art | Runes and ogham as live-coding scores. First source: the Codex Runicus (around 1300), a law code in runes with a melody on its last page | Carved, then *played*. | SuperCollider is missed too much |
@@ -62,6 +63,7 @@ The books of the bibliotheca, including the ones I am not allowed to start yet.
 
 Homunculus runs the agent. Probatio judges it. Clavis carries the verdict.
 Liber proposes the fix. Arcanum holds the better agent, and Malleus checks it again.
+Ratio suggests the budget. Temperantia holds the agent to it.
 Speculum watches. Ratio weighs what it saw. Memoria decides what is carried into the next session.
 Grammatica asks why any of it works. Familiaris asks what it does to me,
 and puts the habits worth trying into my agents' instructions.
