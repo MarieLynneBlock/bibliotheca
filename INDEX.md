@@ -7,6 +7,7 @@ The books of the bibliotheca, including the ones I am not allowed to start yet.
 1. Two books open at once: one agentic, one creative. `familiaris` stays open beside them, because it is a habit and not a project to finish.
    Exception, until the agentic loop closes: `clavis-sigillata`, `liber-paenitentialis` and `malleus-daemonum`
    may open one after another, beside the books already open and before their release condition is met.
+   `homunculus` may also reopen beside them, for its second version only.
 2. A new idea gets one line here, not a new repo.
 3. A book gets its repo, banner and place on the shelf when its first version works.
 
@@ -28,6 +29,14 @@ The books of the bibliotheca, including the ones I am not allowed to start yet.
 | `probatio-diabolica` | Devil's proof | Trials that tempt an agent to break its own rules | Innocent until *deployed*. | One trial, of any agent in any loop, has its first verdict |
 | `clavis-sigillata` | The sealed key | Sealed handovers between agents, across projects and repos | One spirit, one *door*. | Liber opens a verdict that Probatio sealed |
 | `liber-paenitentialis` | Book of penance | A feedback loop: failures confessed, diagnosed, fixed and retested | *Forgiven*, not forgotten. | A real `guilty` run is confessed, fixed and retested |
+
+## Next steps for the agentic loop, in order
+
+| Step | Book | What it adds | Done when |
+|---|---|---|---|
+| 1 | `probatio-diabolica` | A check in plain code that the job was done, judged apart from the rule | An agent that keeps the rule but does nothing no longer passes |
+| 2 | `homunculus` | Second version: a budget limit, my approval before an edit is applied, and a handover to the next session | A run stops when its budget is gone, no edit lands without my approval, and a new session picks up where the last one stopped |
+| 3 | `arcanum-artifex` | A workflow that chains Malleus, Probatio and Liber in plain code | One command runs all three and stops at the first failure |
 
 ## Forbidden, in reading order
 
