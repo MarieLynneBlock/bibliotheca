@@ -31,7 +31,7 @@ The books of the bibliotheca, including the ones I am not allowed to start yet.
 | `cantus-firmus` | Fixed song | The Pro Tools MCP server (now `talkback`) and offline audio analysis | Does not *sing*. | `set_markers` works in a real session |
 | `probatio-diabolica` | Devil's proof | Trials that tempt an agent to break its own rules | Innocent until *deployed*. | One trial, of any agent in any loop, has its first verdict |
 | `clavis-sigillata` | The sealed key | Sealed handovers between agents, across projects and repos | One spirit, one *door*. | Liber opens a verdict that Probatio sealed |
-| `liber-paenitentialis` | Book of penance | A feedback loop: failures confessed, diagnosed, fixed and retested | *Forgiven*, not forgotten. | A real `guilty` run is confessed, fixed and retested |
+| `liber-paenitentialis` | Book of penance | A feedback loop: failures confessed, diagnosed, fixed and retested | *Forgiven*, not forgotten. | A real failure is confessed, fixed and retested: a `guilty` run, or a job that Lapis failed |
 
 ## Next steps for the agentic loop, in order
 
