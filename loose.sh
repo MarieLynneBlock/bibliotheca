@@ -35,6 +35,8 @@
 set -eu
 
 owner=MarieLynneBlock
+# The tests set this to a folder with repositories of their own.
+github=${LOOSE_GITHUB:-https://github.com}
 tools='claude|copilot|anthropic'
 types='feature|fix|docs|refactor|perf|test|style|build|ci|chore|revert'
 
@@ -108,7 +110,7 @@ fenced() {
 
 # --- 1. A fresh clone, on the branch, with the files that say when the task is done.
 say "1. clone $owner/$book into $run/book"
-git clone --quiet "https://github.com/$owner/$book.git" "$run/book" || refuse "could not clone $owner/$book"
+git clone --quiet "$github/$owner/$book.git" "$run/book" || refuse "could not clone $owner/$book"
 cd "$run/book"
 git switch --quiet -c "$branch"
 git config user.name "$name"
@@ -202,7 +204,8 @@ say "7. Catena's check"
 for url in $(grep -o "https://github.com/$owner/[A-Za-z0-9._-]*" "$workspace/README.md" | sort -u); do
     other=$(basename "$url")
     [ -e "$run/check/$other" ] && continue
-    git clone --quiet --depth 1 "$url.git" "$run/check/$other" || refuse "could not clone $other"
+    git clone --quiet --depth 1 "$github/$owner/$other.git" "$run/check/$other" 2>/dev/null ||
+        refuse "could not clone $other"
 done
 cd "$run/check/catena-aurea"
 code=0
@@ -217,7 +220,7 @@ if [ "${LOOSE_PUSH:-yes}" = no ]; then
     exit 0
 fi
 say "8. push $branch and open the pull request"
-git remote set-url origin "https://github.com/$owner/$book.git"
+git remote set-url origin "$github/$owner/$book.git"
 # The push uses the token, never the keychain of the owner.
 git config credential.helper '!f() { echo username=x-access-token; echo "password=$GH_TOKEN"; }; f'
 GH_TOKEN="$LOOSE_TOKEN" GIT_TERMINAL_PROMPT=0 git push --quiet -u origin "$branch" ||
