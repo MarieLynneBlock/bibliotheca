@@ -44,7 +44,18 @@ A book's own instructions win over this file.
 
 ## Private data and shared instructions
 
-`familiaris` is the one book that reaches outside its own folder:
+The tools of the loop keep what they produce in `~/.bibliotheca`, one folder for each
+book: logs, runs, letters and confessions. It is outside every repository, so that a new
+clone loses nothing.
+
+- Do not open, search or quote `~/.bibliotheca` unless asked. It holds everything an
+  agent read and wrote. Leave it out of workspace-wide searches, and never copy
+  anything from it into a repository.
+- A tool never keeps its results inside its own repository by default. A book that
+  starts to produce something gets a folder there, and a `<BOOK>_HOME` variable to
+  move it.
+
+`familiaris` reaches outside its own folder in more ways:
 
 - Do not open, search or quote `familiaris/diary.md` or `~/.familiaris` unless
   asked. They hold the user's private diary and figures. Leave them out of

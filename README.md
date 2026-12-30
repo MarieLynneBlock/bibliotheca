@@ -21,5 +21,10 @@ index and the shared instructions. Each book lives in its own repository.
 Run `./sync.sh` to clone every book listed above into this folder, or to update
 the ones already here. Git ignores book folders here.
 
+What the tools produce is not in any repository. Logs, runs, letters and confessions
+go to `~/.bibliotheca`, one folder for each book, so a new clone loses nothing. To have
+them on another computer too, keep that folder in a private repository or in a synced
+folder. `sync.sh` does not touch it.
+
 To check that the books still fit together, run `uv run catena.py check --books ..`
 from `catena-aurea`. No model runs, and no book is changed.
