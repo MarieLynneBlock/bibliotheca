@@ -141,7 +141,8 @@ does not load when Claude Code starts inside a book.
 because some Copilot IDEs do not read `AGENTS.md`. Edit this file first.
 Rules for one topic go in `.github/instructions/`, with a row in a table above.
 
-The three files there are copied into every book. Each has a shared part, which is the
+Most books have a copy of the three files there. Each has a shared part, which is the
 same everywhere, and below the line that starts with `<!-- own:` a part that belongs to
 its book: scopes, examples and extra rules. Change the shared part here first, then
-copy it into each book. Catena's check fails for a book whose shared part differs.
+copy it into each book that has the files. Catena's check fails for a copy whose shared
+part differs, and skips a book without them. In such a book, follow the files here.
