@@ -17,6 +17,8 @@ A workspace of separate projects. Every book folder is its own project, called a
   for shared files.
 - `sync.sh` clones or updates every book linked in `README.md`. When a book gets
   its GitHub repository, add its link there.
+- `joins.py` checks that what one book writes, the next can read. It belongs to the
+  root because no book may depend on another. It runs no model and changes no book.
 
 ## Before you work
 
@@ -79,6 +81,9 @@ folder that holds `INDEX.md`, also when you were started inside a book.
 - Never commit secrets, `.env` files or local settings.
 - Run the book's own check before you finish. If there is none, or you did not
   run it, say so.
+- After a change to what a book writes for another book, or to a file that another
+  book keeps a copy of, also run `./joins.py` from the root. When a new book joins
+  the chain, add its step there.
 
 ## About these files
 

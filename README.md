@@ -19,3 +19,7 @@ index and the shared instructions. Each book lives in its own repository.
 
 Run `./sync.sh` to clone every book listed above into this folder, or to update
 the ones already here. Git ignores book folders here.
+
+Run `./joins.py` to check that the books still fit together: it takes a hand-made
+example run through Probatio, Clavis, Liber and Malleus, and compares the copies that
+books keep of each other's files. No model runs, and no book is changed.
