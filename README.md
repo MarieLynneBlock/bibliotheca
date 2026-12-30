@@ -27,5 +27,10 @@ go to `~/.bibliotheca`, one folder for each book, so a new clone loses nothing. 
 them on another computer too, keep that folder in a private repository or in a synced
 folder. `sync.sh` does not touch it.
 
+To let an agent work on one book without supervision, run
+`LOOSE_TOKEN=... ./loose.sh <book> <command>`. It gives the command a fresh clone of that
+book and an empty home folder, and keeps it out of this workspace, `~/.bibliotheca` and
+the keys in the home folder. The token should reach that one repository only. macOS only.
+
 To check that the books still fit together, run `uv run catena.py check --books ..`
 from `catena-aurea`. No model runs, and no book is changed.
