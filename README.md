@@ -42,6 +42,11 @@ file from `done/` or one that needs the owner's review. The book's check and Cat
 check must pass before the script pushes the branch and opens a pull request. It never
 merges. The comment at the top of the script lists the steps and the exit codes.
 
+The book needs a line that starts with ``- Check: ` `` in its `AGENTS.md` or its
+`.github/copilot-instructions.md`, or the script refuses it. Each run is kept in
+`~/.bibliotheca/loose`. With `LOOSE_PUSH=no` nothing is pushed, but `LOOSE_TOKEN` must
+still be set.
+
 The fence keeps the command out of this workspace, `~/.bibliotheca` and the keys in the
 home folder, and stops it after `LOOSE_MINUTES`. It does not limit what the command
 spends. Give the command its own cap, such as `--max-budget-usd` for `claude -p`, and a
