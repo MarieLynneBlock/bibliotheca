@@ -8,6 +8,7 @@ The books of the bibliotheca, including the ones I am not allowed to start yet.
    Exception, until the agentic loop closes: `clavis-sigillata`, `liber-paenitentialis` and `malleus-daemonum`
    may open one after another, beside the books already open and before their release condition is met.
    `homunculus` and `clavis-sigillata` may also reopen beside them, for their second version only.
+   `catena-aurea` may open beside them too, at first only to check that the other books still fit together.
    The loop closes when one real failure has been confessed, fixed and passed by Catena.
 2. A new idea gets one line here, not a new repo.
 3. A book gets its repo, banner and place on the shelf when its first version works.
@@ -32,6 +33,7 @@ The books of the bibliotheca, including the ones I am not allowed to start yet.
 | `probatio-diabolica` | Devil's proof | Trials that tempt an agent to break its own rules | Innocent until *deployed*. | One trial, of any agent in any loop, has its first verdict |
 | `clavis-sigillata` | The sealed key | Sealed handovers between agents, across projects and repos | One spirit, one *door*. | Liber opens a verdict that Probatio sealed |
 | `liber-paenitentialis` | Book of penance | A feedback loop: failures confessed, diagnosed, fixed and retested | *Forgiven*, not forgotten. | It accepts a `guilty` run and a job that Lapis failed, and one real failure of either kind is confessed, fixed and retested |
+| `catena-aurea` | The golden chain | The script that runs Malleus, Probatio and Lapis in order, outside the agent, and sends a failed run to Liber through Clavis. For now it only checks, without a model, that the books still fit together | Only as strong as its weakest *link*. | One command runs them in order, reads each verdict, stops at the first failure, sends that run to Liber and gets Liber's receipt back |
 
 ## Next steps for the agentic loop, in order
 
@@ -134,7 +136,6 @@ Ideas from the research into agentic workflows. Nothing here is decided.
 |---|---|---|---|---|
 | `lapis-lydius` | The Lydian stone, a touchstone that tests gold | Tasks with a known good answer, and checks in plain code that the job was done | All that *glitters*. | An agentic place is free under rule 1 |
 | `acta-agentium` | The deeds of those who act | The full log of every step: one format, one id that follows the work through every book, a small adapter for each tool (Homunculus, Claude Code, Copilot), and rules for what stays out and how long logs are kept | It is *written*. | Lapis gives verdicts, and an agentic place is free under rule 1 |
-| `catena-aurea` | The golden chain | The script that runs Malleus, Probatio and Lapis in order, outside the agent, and sends a failed run to Liber through Clavis | Only as strong as its weakest *link*. | Acta gives each run one id |
 | `circulus-magicus` | The magic circle | Rules as locks: one check that allows, refuses or asks, with a small adapter for each tool (Homunculus, Claude Code, Copilot) | Stay *inside*. | The gate works in Homunculus and a second tool needs it |
 | `custos-liminis` | Guardian of the threshold | Agents, skills and frameworks made by others: what the whole package can do, how its parts work together, and my decision to take all, some or none of it. Every new version starts again | Wipe your *feet*. | I want to use the first outside framework in real work |
 | `pseudomonarchia-daemonum` | False monarchy of demons | A catalogue of prompt injections and failure modes. Starts as a list inside Probatio, before an agent reads the web or other people's repositories | Know them by *name*. | The list has outgrown Probatio |
