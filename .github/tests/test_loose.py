@@ -12,7 +12,7 @@ import subprocess
 import tempfile
 import unittest
 
-LOOSE = pathlib.Path(__file__).parent.parent / "loose.sh"
+LOOSE = pathlib.Path(__file__).resolve().parents[2] / "loose.sh"
 OWNER = "MarieLynneBlock"
 
 TASK = """title: feature(probe): add a probe file

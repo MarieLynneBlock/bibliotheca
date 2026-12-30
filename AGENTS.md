@@ -87,7 +87,7 @@ clone loses nothing.
   of one book. Inside it, the rules above still hold, with one difference: commit your
   work on the branch you are on, because only what is committed is taken. Do not push,
   and do not change the files that say when the task is done.
-- After a change to `loose.sh`, run `python3 -m unittest discover tests` in the root. A
+- After a change to `loose.sh`, run `python3 -m unittest discover .github/tests` in the root. A
   change to what the fence keeps out, or to what the work may not touch, needs a test
   that tries to get past it.
 - A task for `loose.sh` needs a check that fails before the work. Write that check
