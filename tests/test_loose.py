@@ -218,6 +218,16 @@ class Case(unittest.TestCase):
         self.assertEqual(done.returncode, 2, done.stderr)
         self.assertIn("not a book that the README links", done.stderr)
 
+    def test_the_check_can_come_from_the_rules_for_copilot(self):
+        shutil.rmtree(self.tmp / "github" / OWNER / "booklet.git")
+        shutil.rmtree(self.tmp / "made" / "booklet")
+        self.repository("booklet", {
+            ".github/copilot-instructions.md": "# Booklet\n\n- Check: `sh check.sh`\n",
+            "check.sh": "true\n",
+        })
+        done = self.loose(DO_THE_TASK)
+        self.assertEqual(done.returncode, 0, done.stderr)
+
     def test_a_book_without_a_check_is_refused(self):
         shutil.rmtree(self.tmp / "github" / OWNER / "booklet.git")
         shutil.rmtree(self.tmp / "made" / "booklet")

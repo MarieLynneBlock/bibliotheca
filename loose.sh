@@ -12,7 +12,8 @@
 #
 # The agent is the only step that is free. Code decides every other one, in this order:
 #   1. a fresh clone of the book from GitHub, on the branch, with the files from done/
-#   2. the book's own check, the `Check:` line of its AGENTS.md. It must fail
+#   2. the book's own check, the `Check:` line of its AGENTS.md or, without one, of
+#      its .github/copilot-instructions.md. It must fail
 #   3. the command, inside the fence and within LOOSE_MINUTES (30 if not set)
 #   4. a second clone that takes only what the command committed
 #   5. no file touched that needs the owner's review, and no AI tool as contributor
@@ -116,8 +117,13 @@ git switch --quiet -c "$branch"
 git config user.name "$name"
 git config user.email "$email"
 base=$(git rev-parse HEAD)
-check=$(git show "$base:AGENTS.md" 2>/dev/null | sed -n 's/^- Check: `\([^`]*\)`.*/\1/p' | head -1)
-[ -n "$check" ] || refuse "$book has no 'Check:' line in AGENTS.md: nothing can say that the job was done"
+# The book's rules are in AGENTS.md, or for a book without one in the file for Copilot.
+check=""
+for rules in AGENTS.md .github/copilot-instructions.md; do
+    check=$(git show "$base:$rules" 2>/dev/null | sed -n 's/^- Check: `\([^`]*\)`.*/\1/p' | head -1)
+    [ -z "$check" ] || break
+done
+[ -n "$check" ] || refuse "$book has no 'Check:' line in its rules: nothing can say that the job was done"
 (cd "$task/done" && find . -type f | sed 's|^\./||' | sort) >"$run/done.txt"
 cp -R "$task/done/." .
 while read -r file; do git add -f -- "$file"; done <"$run/done.txt"
