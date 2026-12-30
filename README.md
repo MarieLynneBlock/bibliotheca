@@ -13,6 +13,7 @@ index and the shared instructions. Each book lives in its own repository.
 - [catena-aurea](https://github.com/MarieLynneBlock/catena-aurea)
 - [clavis-sigillata](https://github.com/MarieLynneBlock/clavis-sigillata)
 - [familiaris](https://github.com/MarieLynneBlock/familiaris)
+- [grammatica-arcana](https://github.com/MarieLynneBlock/grammatica-arcana)
 - [homunculus](https://github.com/MarieLynneBlock/homunculus)
 - [liber-paenitentialis](https://github.com/MarieLynneBlock/liber-paenitentialis)
 - [malleus-daemonum](https://github.com/MarieLynneBlock/malleus-daemonum)
