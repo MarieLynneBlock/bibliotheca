@@ -41,6 +41,9 @@ A book's own instructions win over this file.
 
 - Stay inside the book you were asked to work on. Ask before changing another.
 - Books do not depend on each other's files. Copy what a book needs into it.
+- A copy must not fall behind without anyone noticing. When a book keeps a copy of
+  another book's file, say so in its README, and add the pair to the copies that
+  Catena compares.
 
 ## Private data and shared instructions
 
@@ -120,3 +123,8 @@ does not load when Claude Code starts inside a book.
 `.github/copilot-instructions.md` points here and repeats the critical rules,
 because some Copilot IDEs do not read `AGENTS.md`. Edit this file first.
 Rules for one topic go in `.github/instructions/`, with a row in a table above.
+
+The three files there are copied into every book. Each has a shared part, which is the
+same everywhere, and below the line that starts with `<!-- own:` a part that belongs to
+its book: scopes, examples and extra rules. Change the shared part here first, then
+copy it into each book. Catena's check fails for a book whose shared part differs.
