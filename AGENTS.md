@@ -84,8 +84,11 @@ clone loses nothing.
   review: `.github/CODEOWNERS` in each book lists those files. Never go around this,
   and never merge a pull request yourself.
 - An agent that works without supervision is started with `loose.sh`, on a fresh clone
-  of one book and with a token for that one repository. Inside it, the rules above
-  still hold.
+  of one book. Inside it, the rules above still hold, with one difference: commit your
+  work on the branch you are on, because only what is committed is taken. Do not push,
+  and do not change the files that say when the task is done.
+- A task for `loose.sh` needs a check that fails before the work. Write that check
+  before the run, never during it.
 
 Before each of these, read its file. Paths start at the bibliotheca root, the
 folder that holds `INDEX.md`, also when you were started inside a book.
