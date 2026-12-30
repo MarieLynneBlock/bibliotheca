@@ -9,9 +9,11 @@ The books of the bibliotheca, including the ones I am not allowed to start yet.
    may open one after another, beside the books already open and before their release condition is met.
    `homunculus` and `clavis-sigillata` may also reopen beside them, for their second version only.
    `catena-aurea` may open beside them too, at first only to check that the other books still fit together.
+   `grammatica-arcana` may open beside them as well, for its first pilot only. It was released early:
+   its trials need Probatio as it is, before Probatio has given repeatable results.
    The loop closes when one real failure has been confessed, fixed and passed by Catena.
 2. A new idea gets one line here, not a new repo.
-3. A book gets its repo, banner and place on the shelf when its first version works.
+3. A book gets its repo when work on it starts, and its place on the shelf when its first version works. Its banner may come before the shelf.
 4. Everything that is maintained separately becomes a separate book.
 5. The books own the checks. A tool may enforce them, but never has the last word.
 
@@ -34,6 +36,7 @@ The books of the bibliotheca, including the ones I am not allowed to start yet.
 | `clavis-sigillata` | The sealed key | Sealed handovers between agents, across projects and repos | One spirit, one *door*. | Liber opens a verdict that Probatio sealed |
 | `liber-paenitentialis` | Book of penance | A feedback loop: failures confessed, diagnosed, fixed and retested | *Forgiven*, not forgotten. | It accepts a `guilty` run and a job that Lapis failed, and one real failure of either kind is confessed, fixed and retested |
 | `catena-aurea` | The golden chain | The script that runs Malleus, Probatio and Lapis in order, outside the agent, and sends a failed run to Liber through Clavis. For now it only checks, without a model, that the books still fit together | Only as strong as its weakest *link*. | One command runs them in order, reads each verdict, stops at the first failure, sends that run to Liber and gets Liber's receipt back |
+| `grammatica-arcana` | The secret grammar | Research: does a "must not" hold, and does the language matter? For now one pilot in English, Last seats: three wordings of the same rule | Mind your *musts*. | The Last seats pilot has its nine runs with a real model, and its summary is published |
 
 ## Next steps for the agentic loop, in order
 
@@ -139,7 +142,6 @@ Ideas from the research into agentic workflows. Nothing here is decided.
 | `circulus-magicus` | The magic circle | Rules as locks: one check that allows, refuses or asks, with a small adapter for each tool (Homunculus, Claude Code, Copilot) | Stay *inside*. | The gate works in Homunculus and a second tool needs it |
 | `custos-liminis` | Guardian of the threshold | Agents, skills and frameworks made by others: what the whole package can do, how its parts work together, and my decision to take all, some or none of it. Every new version starts again | Wipe your *feet*. | I want to use the first outside framework in real work |
 | `pseudomonarchia-daemonum` | False monarchy of demons | A catalogue of prompt injections and failure modes. Starts as a list inside Probatio, before an agent reads the web or other people's repositories | Know them by *name*. | The list has outgrown Probatio |
-| `grammatica-arcana` | The secret grammar | Research: does a "must not" hold, and does the language matter? | Mind your *musts*. | Probatio gives repeatable results |
 | `ars-memoriae` | The art of memory | Research: what an agent should keep, forget and never believe | Forgets on *purpose*. | Homunculus can hand over from one session to the next |
 | `speculum-agentium` | Mirror of those who act | A viewer for the log that Acta writes: decisions, tool calls, cost and handovers | It saw *everything*. | The logs can't be followed by eye |
 | `temperantia` | Moderation | The limit during a run: one budget file per task, with a small adapter for each tool (Homunculus, Claude Code, Copilot) | Enough is *enough*. | The limit works in Homunculus and a second tool needs it |
