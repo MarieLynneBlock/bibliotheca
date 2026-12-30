@@ -10,6 +10,7 @@ index and the shared instructions. Each book lives in its own repository.
 
 - [arcanum-artifex](https://github.com/MarieLynneBlock/arcanum-artifex)
 - [bestiarium-artificis](https://github.com/MarieLynneBlock/bestiarium-artificis)
+- [catena-aurea](https://github.com/MarieLynneBlock/catena-aurea)
 - [clavis-sigillata](https://github.com/MarieLynneBlock/clavis-sigillata)
 - [familiaris](https://github.com/MarieLynneBlock/familiaris)
 - [homunculus](https://github.com/MarieLynneBlock/homunculus)
@@ -19,3 +20,6 @@ index and the shared instructions. Each book lives in its own repository.
 
 Run `./sync.sh` to clone every book listed above into this folder, or to update
 the ones already here. Git ignores book folders here.
+
+To check that the books still fit together, run `uv run catena.py check --books ..`
+from `catena-aurea`. No model runs, and no book is changed.

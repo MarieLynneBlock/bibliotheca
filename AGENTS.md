@@ -79,6 +79,10 @@ folder that holds `INDEX.md`, also when you were started inside a book.
 - Never commit secrets, `.env` files or local settings.
 - Run the book's own check before you finish. If there is none, or you did not
   run it, say so.
+- After a change to what a book writes for another book, or to a file that another
+  book keeps a copy of, also run `uv run catena.py check --books ..` from
+  `catena-aurea`. It runs the books by their command lines, without a model, and
+  changes none of them. When a new book joins the chain, its step goes there.
 
 ## About these files
 
