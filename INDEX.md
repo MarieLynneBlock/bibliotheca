@@ -99,6 +99,7 @@ Ideas from the research into agentic workflows. Nothing here is decided.
 |---|---|
 | `arcanum-artifex` | No `web` or `edit` for the two reviewers when they read work made by others |
 | `arcanum-artifex` | A `--strict` option for `validate-views.py`, so that a mismatch can stop a chain |
+| `arcanum-artifex` | APM as a way to install from the library, with fixed versions. For now `link.sh` links a selection |
 | `arcanum-artifex` | Declared handovers in `agentic-dev-team`, so that plain code can check them |
 | `homunculus` | A snapshot before each run, so that a run can be undone |
 | `homunculus` | The agent proposes its changes, and code applies them after the checks |
