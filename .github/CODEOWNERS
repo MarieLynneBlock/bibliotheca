@@ -3,3 +3,5 @@
 /.github/ @MarieLynneBlock
 /AGENTS.md @MarieLynneBlock
 /INDEX.md @MarieLynneBlock
+# It builds the fence around an agent that works without supervision.
+/loose.sh @MarieLynneBlock
