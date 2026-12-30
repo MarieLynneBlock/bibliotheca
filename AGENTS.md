@@ -97,7 +97,7 @@ folder that holds `INDEX.md`, also when you were started inside a book.
 
 ## The tools of the loop
 
-The books that are run in a chain share two habits, so that a chain never has to read
+The books that are run in a chain share three habits, so that a chain never has to read
 text that was written for people:
 
 - Exit codes: 0 when the tool did its work, 1 when it did its work and found what it
@@ -105,6 +105,11 @@ text that was written for people:
   no 1.
 - With `--json`, a tool prints one object with a `format` name, a `result` and the same
   fields every time. A problem is in it too. A change to those fields needs a new name.
+
+- One id for each piece of work. The loop that runs the agent makes it: it is the `run`
+  in every line of its log. Every tool that writes about that run copies it as `work`.
+  No tool makes an id of its own for a run, and a format that is new or gets a new
+  version carries `work` from the start.
 
 Each book's README says what its own codes and fields mean.
 
