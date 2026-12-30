@@ -1,4 +1,4 @@
-# The rule that no AI tool is listed as a contributor.
+# The tests of loose.sh, and the rule that no AI tool is listed as a contributor.
 # Both run on every pull request, and `main` only takes a pull request that passed.
 name: Checks
 
@@ -11,6 +11,16 @@ permissions:
   contents: read
 
 jobs:
+  # On macOS, because the fence of loose.sh is built with sandbox-exec.
+  tests:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install uv
+        run: pipx install uv
+      - name: Run the tests
+        run: python3 -m unittest discover tests
+
   attribution:
     runs-on: ubuntu-latest
     steps:
