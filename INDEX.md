@@ -31,7 +31,7 @@ The books of the bibliotheca, including the ones I am not allowed to start yet.
 | Book | Means | Holds | Tagline | First version is done when |
 |---|---|---|---|---|
 | `familiaris` | The familiar | A personal feedback loop: how I use AI, one change at a time, and what it does to me. It reads my agents' logs, keeps a diary, tries one pattern for 14 days and asks a month later what I still know | Who is walking *whom*? | Homunculus is built and the one-month recall check is done |
-| `cantus-firmus` | Fixed song | The Pro Tools MCP server (now `talkback`) and offline audio analysis | Does not *sing*. | `set_markers` works in a real session |
+| `cantus-firmus` | Fixed song | The Pro Tools MCP server and offline audio analysis. It lives in its own private repository, `talkback`, so its folder here stays empty and the README does not link it | Does not *sing*. | `set_markers` works in a real session |
 | `probatio-diabolica` | Devil's proof | Trials that tempt an agent to break its own rules | Innocent until *deployed*. | One trial, of any agent in any loop, has its first verdict |
 | `clavis-sigillata` | The sealed key | Sealed handovers between agents, across projects and repos | One spirit, one *door*. | Liber opens a verdict that Probatio sealed |
 | `liber-paenitentialis` | Book of penance | A feedback loop: failures confessed, diagnosed, fixed and retested | *Forgiven*, not forgotten. | It accepts a `guilty` run and a job that Lapis failed, and one real failure of either kind is confessed, fixed and retested |
