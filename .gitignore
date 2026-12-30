@@ -6,9 +6,9 @@
 !/AGENTS.md
 !/sync.sh
 !/loose.sh
-!/tests/
 !/.github/
 !/.claude/
 
 .claude/settings.local.json
 .DS_Store
+__pycache__/

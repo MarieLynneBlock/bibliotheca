@@ -19,7 +19,7 @@ jobs:
       - name: Install uv
         run: pipx install uv
       - name: Run the tests
-        run: python3 -m unittest discover tests
+        run: python3 -m unittest discover .github/tests
 
   attribution:
     runs-on: ubuntu-latest
