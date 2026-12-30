@@ -8,8 +8,9 @@ A workspace of separate projects. Every book folder is its own project, called a
 - Every book always gets its own git repository and its own GitHub remote. The
   rules in `INDEX.md` say when. Until then its work is not committed anywhere,
   and never to the root.
-- The root is a separate, private repository, `MarieLynneBlock/bibliotheca`. It
+- The root is a separate, public repository, `MarieLynneBlock/bibliotheca`. It
   tracks only the shared files named in `.gitignore`, never a book's files.
+  Anyone can read it, so nothing private goes into the index or these rules.
 - Never add a book to the root: not with `git add -f`, not as a submodule or
   subtree, and not by loosening `.gitignore`. Never point a book at the root's
   remote.
