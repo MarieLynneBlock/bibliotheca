@@ -84,6 +84,19 @@ folder that holds `INDEX.md`, also when you were started inside a book.
   `catena-aurea`. It runs the books by their command lines, without a model, and
   changes none of them. When a new book joins the chain, its step goes there.
 
+## The tools of the loop
+
+The books that are run in a chain share two habits, so that a chain never has to read
+text that was written for people:
+
+- Exit codes: 0 when the tool did its work, 1 when it did its work and found what it
+  looks for, 2 when it refused or could not do it. A tool that looks for nothing has
+  no 1.
+- With `--json`, a tool prints one object with a `format` name, a `result` and the same
+  fields every time. A problem is in it too. A change to those fields needs a new name.
+
+Each book's README says what its own codes and fields mean.
+
 ## About these files
 
 This file holds the rules. `.claude/CLAUDE.md` is a symlink to it: an `@` import
