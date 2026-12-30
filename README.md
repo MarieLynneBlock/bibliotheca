@@ -15,6 +15,7 @@ index and the shared instructions. Each book lives in its own repository.
 - [familiaris](https://github.com/MarieLynneBlock/familiaris)
 - [grammatica-arcana](https://github.com/MarieLynneBlock/grammatica-arcana)
 - [homunculus](https://github.com/MarieLynneBlock/homunculus)
+- [lapis-lydius](https://github.com/MarieLynneBlock/lapis-lydius)
 - [liber-paenitentialis](https://github.com/MarieLynneBlock/liber-paenitentialis)
 - [malleus-daemonum](https://github.com/MarieLynneBlock/malleus-daemonum)
 - [probatio-diabolica](https://github.com/MarieLynneBlock/probatio-diabolica)
