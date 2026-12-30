@@ -45,7 +45,9 @@ The fence keeps the command out of this workspace, `~/.bibliotheca` and the keys
 home folder, and stops it after `LOOSE_MINUTES`. It does not limit what the command
 spends. Give the command its own cap, such as `--max-budget-usd` for `claude -p`, and a
 key that has a limit of its own. macOS only.
-[TODO] The steps were tried with scripted commands only, not yet with a real agent.
+Its tests are in `tests/`: `python3 -m unittest discover tests`. They use made-up
+repositories and a scripted command, so no model runs and nothing leaves the computer.
+[TODO] The steps were not yet tried with a real agent.
 
 To check that the books still fit together, run `uv run catena.py check --books ..`
 from `catena-aurea`. No model runs, and no book is changed.
