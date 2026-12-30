@@ -36,6 +36,8 @@ A book's own instructions win over this file.
   a book listed under Forbidden or Dreams unless asked to work on that book.
 - A new idea gets one line in `INDEX.md`, not a new folder or repository.
 - Change a book's status only when asked.
+- A book that is worked on is listed as on the shelf or open. Catena's check fails when
+  the README links a book, or a folder has files in it, while the index says otherwise.
 
 ## Boundaries
 
