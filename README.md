@@ -28,5 +28,27 @@ go to `~/.bibliotheca`, one folder for each book, so a new clone loses nothing. 
 them on another computer too, keep that folder in a private repository or in a synced
 folder. `sync.sh` does not touch it.
 
+To let an agent do one task on one book without supervision, run `loose.sh`:
+
+```sh
+LOOSE_TOKEN=... LOOSE_PASS=ANTHROPIC_API_KEY ./loose.sh <book> <task folder> <command>
+```
+
+The task folder holds `task.md`, with the title of the pull request, the branch and the
+task, and `done/`, with the files that say when the task is done, such as a test. The
+script clones the book, sees the book's own check fail with those files, runs the
+command in a fence, and then takes only what was committed. The work may not change a
+file from `done/` or one that needs the owner's review. The book's check and Catena's
+check must pass before the script pushes the branch and opens a pull request. It never
+merges. The comment at the top of the script lists the steps and the exit codes.
+
+The fence keeps the command out of this workspace, `~/.bibliotheca` and the keys in the
+home folder, and stops it after `LOOSE_MINUTES`. It does not limit what the command
+spends. Give the command its own cap, such as `--max-budget-usd` for `claude -p`, and a
+key that has a limit of its own. macOS only.
+Its tests are in `tests/`: `python3 -m unittest discover tests`. They use made-up
+repositories and a scripted command, so no model runs and nothing leaves the computer.
+[TODO] The steps were not yet tried with a real agent.
+
 To check that the books still fit together, run `uv run catena.py check --books ..`
 from `catena-aurea`. No model runs, and no book is changed.

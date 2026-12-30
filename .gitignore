@@ -5,6 +5,8 @@
 !/INDEX.md
 !/AGENTS.md
 !/sync.sh
+!/loose.sh
+!/tests/
 !/.github/
 !/.claude/
 

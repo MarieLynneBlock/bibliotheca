@@ -78,6 +78,20 @@ clone loses nothing.
   the book's for a book, the root's for shared files. If a book has no `.git`
   yet, git falls through to the root: stop and ask, do not commit there.
 - Do not run `git init`, commit or push unless asked.
+- `main` is locked in every repository. A change reaches it through a pull request
+  whose checks passed: the book's own tests, the joins, and no AI tool listed as a
+  contributor. A change to the checks or to the rules for agents also needs the owner's
+  review: `.github/CODEOWNERS` in each book lists those files. Never go around this,
+  and never merge a pull request yourself.
+- An agent that works without supervision is started with `loose.sh`, on a fresh clone
+  of one book. Inside it, the rules above still hold, with one difference: commit your
+  work on the branch you are on, because only what is committed is taken. Do not push,
+  and do not change the files that say when the task is done.
+- After a change to `loose.sh`, run `python3 -m unittest discover tests` in the root. A
+  change to what the fence keeps out, or to what the work may not touch, needs a test
+  that tries to get past it.
+- A task for `loose.sh` needs a check that fails before the work. Write that check
+  before the run, never during it.
 
 Before each of these, read its file. Paths start at the bibliotheca root, the
 folder that holds `INDEX.md`, also when you were started inside a book.
