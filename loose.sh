@@ -83,6 +83,15 @@ cp "$task/task.md" "$run/task.md"
 name=$(git config user.name) && email=$(git config user.email) ||
     refuse "git has no user.name and user.email to commit with"
 
+# git and uv look at every folder above the one they work in. They may see that those are
+# there, and nothing in them: ~/.bibliotheca is above the run, and stays closed.
+above=""
+folder=$run
+while [ "$folder" != / ]; do
+    folder=$(dirname "$folder")
+    above="$above (literal \"$folder\")"
+done
+
 cat >"$run/fence.sb" <<EOF
 (version 1)
 (allow default)
@@ -100,6 +109,7 @@ cat >"$run/fence.sb" <<EOF
     (subpath "$real_home/.git-credentials")
     (subpath "$real_home/Library/Keychains"))
 (deny file-write* (subpath "$real_home"))
+(allow file-read-metadata$above)
 (allow file-read* file-write* (subpath "$run"))
 EOF
 
@@ -131,8 +141,12 @@ git diff --cached --quiet && refuse "the files in done/ are in the book already,
 git commit --quiet -m "test($scope): add the check that says when the task is done"
 start=$(git rev-parse HEAD)
 
-# --- 2. The check must be able to fail.
+# --- 2. The check must be able to fail, and not because the fence stops the tools.
 say "2. the check must fail before the work: $check"
+{
+    fenced git clone --quiet --no-hardlinks "$run/book" "$run/home/try-git" &&
+        fenced uv venv --quiet "$run/home/try-uv"
+} >"$run/tools.txt" 2>&1 || refuse "git or uv cannot work inside the fence. See $run/tools.txt"
 if fenced sh -c "$check" >"$run/check-before.txt" 2>&1; then
     refuse "the check passes before any work was done, so it cannot say when the task is done"
 fi
@@ -169,8 +183,9 @@ code=$(cat "$run/command-code.txt")
 # --- 4. A second clone takes only what was committed: no settings, hooks or loose files.
 say "4. take what was committed on $branch"
 cd "$run/check"
-fenced git clone --quiet --no-hardlinks --branch "$branch" "$run/book" "$run/check/$book" 2>/dev/null ||
-    found "the branch $branch is gone"
+fenced git -C "$run/book" show-ref --quiet --verify "refs/heads/$branch" || found "the branch $branch is gone"
+fenced git clone --quiet --no-hardlinks --branch "$branch" "$run/book" "$run/check/$book" 2>"$run/clone.txt" ||
+    refuse "could not clone the work in $run/book. See $run/clone.txt"
 cd "$run/check/$book"
 git merge-base --is-ancestor "$start" HEAD 2>/dev/null ||
     found "the commit with the files from done/ is no longer below the work"

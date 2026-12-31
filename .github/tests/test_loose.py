@@ -39,12 +39,15 @@ class Case(unittest.TestCase):
             "HOME": str(self.tmp / "home"),
             "GIT_CONFIG_GLOBAL": str(settings),
             "LOOSE_GITHUB": str(self.tmp / "github"),
-            "LOOSE_HOME": str(self.tmp / "runs"),
             "LOOSE_TOKEN": "not-a-token",
             "LOOSE_PUSH": "no",
             "SECRET": "from the shell",
         }
-        (self.tmp / "home").mkdir()
+        # The runs are where a real one keeps them: in a folder that the fence closes.
+        self.private = self.tmp / "home" / ".bibliotheca"
+        (self.private / "loose" / "earlier-run").mkdir(parents=True)
+        (self.private / "log.txt").write_text("what an agent read\n")
+        (self.private / "loose" / "earlier-run" / "log.txt").write_text("what an agent read\n")
         os.environ["GIT_CONFIG_GLOBAL"] = str(settings)
         self.addCleanup(os.environ.pop, "GIT_CONFIG_GLOBAL", None)
 
@@ -144,6 +147,25 @@ class Case(unittest.TestCase):
         self.assertIn("secret=none token=nonenone kept=yes", done.stderr)
         self.assertIn("task=Add a file PROBE.txt", done.stderr)
 
+    def test_the_folders_above_the_run_stay_closed(self):
+        probe = (
+            f'cd "{self.private}"; cat log.txt loose/earlier-run/log.txt "{self.private}/log.txt" '
+            f'"{self.private}/loose/earlier-run/log.txt"; '
+            f'ls "{self.private}" "{self.private}/loose" "{self.private}/loose/earlier-run"; '
+            f'echo x > "{self.private}/written"; echo x > "{self.private}/loose/written"; '
+            'cd "$(dirname "$LOOSE_TASK")/book"; ' + DO_THE_TASK
+        )
+        done = self.loose(probe)
+        self.assertEqual(done.returncode, 0, done.stderr)
+        self.assertNotIn("what an agent read", done.stderr)
+        self.assertNotIn("\nearlier-run", done.stderr)
+        self.assertNotIn("\nlog.txt", done.stderr)
+        self.assertEqual([], [*self.private.glob("written"), *self.private.glob("loose/written")])
+
+    def test_runs_can_be_kept_somewhere_else(self):
+        done = self.loose(DO_THE_TASK, LOOSE_HOME=str(self.tmp / "runs"))
+        self.assertEqual(done.returncode, 0, done.stderr)
+
     def found(self, command, message):
         done = self.loose(command)
         self.assertEqual(done.returncode, 1, done.stderr)
@@ -151,6 +173,9 @@ class Case(unittest.TestCase):
 
     def test_no_commit_is_found(self):
         self.found("echo x > PROBE.txt", "nothing was committed")
+
+    def test_a_branch_that_is_gone_is_found(self):
+        self.found("git switch -q main && git branch -q -D feature/loose-probe", "feature/loose-probe is gone")
 
     def test_the_wrong_work_is_found(self):
         self.found('echo x > OTHER.txt && git add . && git commit -q -m "fix(x): y"', "the check still fails")
@@ -199,6 +224,15 @@ class Case(unittest.TestCase):
     def test_a_check_that_cannot_fail_is_refused(self):
         self.task({"NOTE.txt": "nothing that the check reads\n"})
         self.refused("the check passes before any work was done")
+
+    def test_a_tool_that_the_fence_stops_is_not_a_failed_check(self):
+        uv = self.tmp / "bin" / "uv"
+        uv.write_text("#!/bin/sh\nexit 2\n")
+        uv.chmod(0o755)
+        self.refused("git or uv cannot work inside the fence")
+
+    def test_work_that_cannot_be_cloned_is_not_a_branch_that_is_gone(self):
+        self.refused("could not clone the work", DO_THE_TASK + ' && mkdir -p "../check/booklet/in-the-way"')
 
     def test_a_task_without_done_is_refused(self):
         shutil.rmtree(self.tmp / "task" / "done")
