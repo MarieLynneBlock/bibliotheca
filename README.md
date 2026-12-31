@@ -29,6 +29,17 @@ go to `~/.bibliotheca`, one folder for each book, so a new clone loses nothing. 
 them on another computer too, keep that folder in a private repository or in a synced
 folder. `sync.sh` does not touch it.
 
+To make a new book, start Claude Code or Copilot in this folder and ask for it, or choose
+the agent `book-maker`. It works in three steps, each a skill of its own in
+[.github/skills/](.github/skills/): `new-book`, `publish-book` and `book-banner`. The parts
+that are the same every time are code:
+
+```sh
+python3 .github/book.py check --github    # what is missing in the set-up of the books
+python3 .github/book.py start <book> <name>.py
+python3 .github/book.py lock <book>       # shows the lock for main, --write sets it
+```
+
 To let an agent do one task on one book without supervision, run `loose.sh`:
 
 ```sh
