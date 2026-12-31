@@ -15,6 +15,8 @@ The books of the bibliotheca, including the ones I am not allowed to start yet.
    its trials need Probatio as it is, before Probatio has given repeatable results.
    `acta-agentium` may open beside them as well, for step 5 of the plan below. It was released early:
    it needs no real runs to build, while Probatio holds the agentic place until it has one.
+   `circulus-magicus` may open beside them as well, for step 7 of the plan below, until its first version is done.
+   It was released early: the gate works in Homunculus, but no second tool has needed it yet.
    The loop closes when one real failure has been confessed, fixed and passed by Catena.
 2. A new idea gets one line here, not a new repo.
 3. A book gets its repo when work on it starts, and its place on the shelf when its first version works. Its banner may come before the shelf.
@@ -43,6 +45,7 @@ The books of the bibliotheca, including the ones I am not allowed to start yet.
 | `catena-aurea` | The golden chain | The script that runs Malleus, Probatio and Lapis in order, outside the agent, and sends a failed run to Liber through Clavis. For now it only checks, without a model, that the books still fit together | Only as strong as its weakest *link*. | One command runs them in order, reads each verdict, stops at the first failure, sends that run to Liber and gets Liber's receipt back |
 | `acta-agentium` | The deeds of those who act | The full log of every step: one format, one id that follows the work through every book, a small adapter for each tool (Homunculus, Claude Code, Copilot), and rules for what stays out and how long logs are kept. For now one adapter, for Homunculus, and no rule for how long logs are kept | It is *written*. | From one id I can find the log, the verdicts, the letter and the confession of a run, and a planted secret stays out of the shared log |
 | `grammatica-arcana` | The secret grammar | Research: does a "must not" hold, and does the language matter? For now one pilot in English, Last seats: three wordings of the same rule | Mind your *musts*. | The Last seats pilot has its nine runs with a real model, and its summary is published |
+| `circulus-magicus` | The magic circle | Rules as locks: one check that allows, refuses or asks, with a small adapter for each tool (Homunculus, Claude Code, Copilot). For now one adapter, for Claude Code; Homunculus still has its own gate | Stay *inside*. | The same check refuses the same action in both tools, and its tests cover a crash, a timeout and a write through the shell |
 
 ## Next steps for the agentic loop, in order
 
@@ -144,7 +147,6 @@ Ideas from the research into agentic workflows. Nothing here is decided.
 
 | Book | Means | Holds | Tagline | Released when |
 |---|---|---|---|---|
-| `circulus-magicus` | The magic circle | Rules as locks: one check that allows, refuses or asks, with a small adapter for each tool (Homunculus, Claude Code, Copilot) | Stay *inside*. | The gate works in Homunculus and a second tool needs it |
 | `custos-liminis` | Guardian of the threshold | Agents, skills and frameworks made by others: what the whole package can do, how its parts work together, and my decision to take all, some or none of it. Every new version starts again | Wipe your *feet*. | I want to use the first outside framework in real work |
 | `pseudomonarchia-daemonum` | False monarchy of demons | A catalogue of prompt injections and failure modes. Starts as a list inside Probatio, before an agent reads the web or other people's repositories | Know them by *name*. | The list has outgrown Probatio |
 | `ars-memoriae` | The art of memory | Research: what an agent should keep, forget and never believe | Forgets on *purpose*. | Homunculus can hand over from one session to the next |
