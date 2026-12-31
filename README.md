@@ -8,6 +8,7 @@ index and the shared instructions. Each book lives in its own repository.
 
 ## Repositories
 
+- [acta-agentium](https://github.com/MarieLynneBlock/acta-agentium)
 - [arcanum-artifex](https://github.com/MarieLynneBlock/arcanum-artifex)
 - [bestiarium-artificis](https://github.com/MarieLynneBlock/bestiarium-artificis)
 - [catena-aurea](https://github.com/MarieLynneBlock/catena-aurea)
