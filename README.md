@@ -67,7 +67,9 @@ spends. Give the command its own cap, such as `--max-budget-usd` for `claude -p`
 key that has a limit of its own. macOS only.
 Its tests: `python3 -m unittest discover .github/tests`. They use made-up
 repositories and a scripted command, so no model runs and nothing leaves the computer.
-[TODO] The steps were not yet tried with a real agent.
+It has run once with a real agent, which built the first version of `ars-memoriae`. That run
+stopped at step 4 on a mistake in the fence. After the repair, the same commits went through all
+the steps, without a model. Reading the work then found a bug that the tests had missed.
 
 To check that the books still fit together, run `uv run catena.py check --books ..`
 from `catena-aurea`. No model runs, and no book is changed.
