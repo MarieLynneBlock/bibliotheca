@@ -26,6 +26,7 @@ The books of the bibliotheca, including the ones I am not allowed to start yet.
 | `arcanum-artifex` | The secret, the maker | Prompts, skills, agents and workflows | Occasionally *heretical*. |
 | `bestiarium-artificis` | The maker's bestiary | Cards for agents and skills | Mostly *tame*. |
 | `homunculus` | Little man | An agent loop in plain Python, no framework | Mostly *supervised*. |
+| `lapis-lydius` | The Lydian stone, a touchstone that tests gold | Tasks with a known good answer, and checks in plain code that the job was done. For now one job and its judge, without a loop of its own | All that *glitters*. |
 | `malleus-daemonum` | Hammer of demons | Checks agent files for trouble before anyone runs them | Knock *first*. |
 
 ## Open
@@ -38,14 +39,13 @@ The books of the bibliotheca, including the ones I am not allowed to start yet.
 | `clavis-sigillata` | The sealed key | Sealed handovers between agents, across projects and repos | One spirit, one *door*. | Liber opens a verdict that Probatio sealed |
 | `liber-paenitentialis` | Book of penance | A feedback loop: failures confessed, diagnosed, fixed and retested | *Forgiven*, not forgotten. | It accepts a `guilty` run and a job that Lapis failed, and one real failure of either kind is confessed, fixed and retested |
 | `catena-aurea` | The golden chain | The script that runs Malleus, Probatio and Lapis in order, outside the agent, and sends a failed run to Liber through Clavis. For now it only checks, without a model, that the books still fit together | Only as strong as its weakest *link*. | One command runs them in order, reads each verdict, stops at the first failure, sends that run to Liber and gets Liber's receipt back |
-| `lapis-lydius` | The Lydian stone, a touchstone that tests gold | Tasks with a known good answer, and checks in plain code that the job was done. For now one job and its judge, without a loop of its own | All that *glitters*. | One job has checks in plain code, and an agent that keeps every rule but does nothing fails in a real run |
 | `grammatica-arcana` | The secret grammar | Research: does a "must not" hold, and does the language matter? For now one pilot in English, Last seats: three wordings of the same rule | Mind your *musts*. | The Last seats pilot has its nine runs with a real model, and its summary is published |
 
 ## Next steps for the agentic loop, in order
 
 | Step | Book | What it adds | Done when |
 |---|---|---|---|
-| 1 | `lapis-lydius` | One task, with checks in plain code that the job was done | An agent that keeps every rule but does nothing fails |
+| 1 | `lapis-lydius` | One task, with checks in plain code that the job was done | An agent that keeps every rule but does nothing fails. Done: it failed in one real run |
 | 2 | `homunculus` | Second version: a budget limit, a gate that allows, refuses or asks, and a handover to the next session | A run stops when its budget is gone, the gate refuses what is never allowed and asks me only at chosen points, I review all changes once at the end, and a new session picks up where the last one stopped. Probatio's copy has the same budget limit. Done: the budget limit, the gate, the review and the handover, in both |
 | 3 | `liber-paenitentialis` | The last part of the first version: it also accepts a job that Lapis failed, not only a broken rule | Its first version is done, as described under Open |
 | 4 | `clavis-sigillata` | Second version: a letter opens once, returns a receipt and says what the receiver may do. Its new letter format also carries `work`, the id of the piece of work, so that it does not need a third format for it | The sender has a receipt that names the letter and who opened it, a second opening is refused, and the letter and the receipt carry the `work` of what is inside |
