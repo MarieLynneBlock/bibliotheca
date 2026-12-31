@@ -12,6 +12,7 @@ index and the shared instructions. Each book lives in its own repository.
 - [arcanum-artifex](https://github.com/MarieLynneBlock/arcanum-artifex)
 - [bestiarium-artificis](https://github.com/MarieLynneBlock/bestiarium-artificis)
 - [catena-aurea](https://github.com/MarieLynneBlock/catena-aurea)
+- [circulus-magicus](https://github.com/MarieLynneBlock/circulus-magicus)
 - [clavis-sigillata](https://github.com/MarieLynneBlock/clavis-sigillata)
 - [familiaris](https://github.com/MarieLynneBlock/familiaris)
 - [grammatica-arcana](https://github.com/MarieLynneBlock/grammatica-arcana)
