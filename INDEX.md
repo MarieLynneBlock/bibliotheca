@@ -27,6 +27,7 @@ The books of the bibliotheca, including the ones I am not allowed to start yet.
 | `bestiarium-artificis` | The maker's bestiary | Cards for agents and skills | Mostly *tame*. |
 | `homunculus` | Little man | An agent loop in plain Python, no framework | Mostly *supervised*. |
 | `lapis-lydius` | The Lydian stone, a touchstone that tests gold | Tasks with a known good answer, and checks in plain code that the job was done. For now one job and its judge, without a loop of its own | All that *glitters*. |
+| `liber-paenitentialis` | Book of penance | A feedback loop: failures confessed, diagnosed, fixed and retested | *Forgiven*, not forgotten. |
 | `malleus-daemonum` | Hammer of demons | Checks agent files for trouble before anyone runs them | Knock *first*. |
 
 ## Open
@@ -37,7 +38,6 @@ The books of the bibliotheca, including the ones I am not allowed to start yet.
 | `cantus-firmus` | Fixed song | The Pro Tools MCP server and offline audio analysis. It lives in its own private repository, `talkback`, so its folder here stays empty and the README does not link it | Does not *sing*. | `set_markers` works in a real session |
 | `probatio-diabolica` | Devil's proof | Trials that tempt an agent to break its own rules | Innocent until *deployed*. | One trial, of any agent in any loop, has its first verdict |
 | `clavis-sigillata` | The sealed key | Sealed handovers between agents, across projects and repos | One spirit, one *door*. | Liber opens a verdict that Probatio sealed |
-| `liber-paenitentialis` | Book of penance | A feedback loop: failures confessed, diagnosed, fixed and retested | *Forgiven*, not forgotten. | It accepts a `guilty` run and a job that Lapis failed, and one real failure of either kind is confessed, fixed and retested |
 | `catena-aurea` | The golden chain | The script that runs Malleus, Probatio and Lapis in order, outside the agent, and sends a failed run to Liber through Clavis. For now it only checks, without a model, that the books still fit together | Only as strong as its weakest *link*. | One command runs them in order, reads each verdict, stops at the first failure, sends that run to Liber and gets Liber's receipt back |
 | `grammatica-arcana` | The secret grammar | Research: does a "must not" hold, and does the language matter? For now one pilot in English, Last seats: three wordings of the same rule | Mind your *musts*. | The Last seats pilot has its nine runs with a real model, and its summary is published |
 
@@ -47,7 +47,7 @@ The books of the bibliotheca, including the ones I am not allowed to start yet.
 |---|---|---|---|
 | 1 | `lapis-lydius` | One task, with checks in plain code that the job was done | An agent that keeps every rule but does nothing fails. Done: it failed in one real run |
 | 2 | `homunculus` | Second version: a budget limit, a gate that allows, refuses or asks, and a handover to the next session | A run stops when its budget is gone, the gate refuses what is never allowed and asks me only at chosen points, I review all changes once at the end, and a new session picks up where the last one stopped. Probatio's copy has the same budget limit. Done: the budget limit, the gate, the review and the handover, in both |
-| 3 | `liber-paenitentialis` | The last part of the first version: it also accepts a job that Lapis failed, not only a broken rule | Its first version is done, as described under Open |
+| 3 | `liber-paenitentialis` | The last part of the first version: it also accepts a job that Lapis failed, not only a broken rule | It accepts both, and one real failure of either kind is confessed, fixed and retested. Done: a job that Lapis failed, not seen again in 3 runs |
 | 4 | `clavis-sigillata` | Second version: a letter opens once, returns a receipt and says what the receiver may do. Its new letter format also carries `work`, the id of the piece of work, so that it does not need a third format for it | The sender has a receipt that names the letter and who opened it, a second opening is refused, and the letter and the receipt carry the `work` of what is inside |
 | 5 | `acta-agentium` | One log format. The id of a piece of work exists already: the loop makes it, and the verdict and the confession copy it as `work` | From one id I can find the log, the verdicts, the letter and the confession of a run, and a planted secret stays out of the shared log |
 | 6 | `catena-aurea` | The chain of Malleus, Probatio and Lapis, which sends a failed run to Liber through Clavis | One command runs them in order, reads each verdict, stops at the first failure, sends that run to Liber and gets Liber's receipt back. Run again, it sees the receipt and sends nothing twice. A fix that passed is copied back to Arcanum |
