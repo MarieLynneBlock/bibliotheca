@@ -28,6 +28,8 @@ The critical rules, for tools that cannot open it:
   whose checks passed. Never go around this, and never merge one yourself.
 - Before you commit, create a branch or open a pull request, read the file for it
   in `.github/instructions/` at the root.
+- Before you start, publish or draw a banner for a book, read the skill for it in
+  `.github/skills/` at the root.
 - Run the book's own check before you finish. If there is none, or you did not run
   it, say so.
 - Do not invent features or results. Mark gaps with `[TODO]`.

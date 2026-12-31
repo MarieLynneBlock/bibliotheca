@@ -89,7 +89,8 @@ clone loses nothing.
   and do not change the files that say when the task is done.
 - After a change to `loose.sh`, run `python3 -m unittest discover .github/tests` in the root. A
   change to what the fence keeps out, or to what the work may not touch, needs a test
-  that tries to get past it.
+  that tries to get past it. Run the same tests after a change to `.github/book.py` or to a
+  script of a skill.
 - A task for `loose.sh` needs a check that fails before the work. Write that check
   before the run, never during it.
 
@@ -101,6 +102,9 @@ folder that holds `INDEX.md`, also when you were started inside a book.
 | Commit | `.github/instructions/commits.instructions.md` |
 | Create a branch | `.github/instructions/branches.instructions.md` |
 | Open or edit a pull request | `.github/instructions/pull-requests.instructions.md` |
+| Start, plan or build a new book | `.github/skills/new-book/SKILL.md` |
+| Put a book on GitHub, or check its set-up | `.github/skills/publish-book/SKILL.md` |
+| Make or change a banner | `.github/skills/book-banner/SKILL.md` |
 
 ## Working style
 
@@ -146,3 +150,8 @@ same everywhere, and below the line that starts with `<!-- own:` a part that bel
 its book: scopes, examples and extra rules. Change the shared part here first, then
 copy it into each book that has the files. Catena's check fails for a copy whose shared
 part differs, and skips a book without them. In such a book, follow the files here.
+
+Skills are in `.github/skills/` and the agent `book-maker` is in `.github/agents/`. That is
+where Copilot looks. Claude Code looks in `.claude/skills/` and `.claude/agents/`, which
+hold links to the same files. A new one needs a link there too. They load only in a session
+that starts in the root, because a book is a repository of its own.
